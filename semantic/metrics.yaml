@@ -1,0 +1,163 @@
+# Tomato Ads Semantic Layer (v1.0)
+# Single source of truth for the AI Analyst (M6), POST /api/ask, and BI dashboards.
+
+version: "1.0"
+warehouse: "data/processed/tomato_ads.db"
+engine: "sqlite3 (3.46.1, read-only URI + C-level set_authorizer)"
+
+dataset:
+  date_range: ["2026-04-06", "2026-10-04"]
+  timezone: "IST"
+  currency: "INR"
+  week_convention: "dataset_week (1..26, Mon 2026-04-06 = Week 1 / ISO Week 15; iso_week = dataset_week + 14)"
+  ratio_return_convention: "Fractions (e.g., 0.022937 for 2.2937%) in JSON value; both % and fraction stated in answer."
+  rollout_waves:
+    wave_1:
+      launch_date: "2026-06-01"
+      start_week: 9
+      cities: [Bengaluru, Hyderabad, Pune, Chennai]
+    wave_2:
+      launch_date: "2026-07-27"
+      start_week: 17
+      cities: [Ahmedabad, Delhi, Jaipur, Kolkata, Mumbai]
+
+approved_tables:
+  dim_restaurant:
+    pk: restaurant_id
+    columns: [restaurant_id, name, city, cuisine, rating, rating_tier, avg_item_price, onboarded_at, rollout_wave, city_launch_date, ever_ran_boost, campaign_id, campaign_start_date, campaign_end_date, campaign_start_week, campaign_end_week, objective, daily_budget_inr, cpc_bid_inr, campaign_ended_early]
+  dim_campaign:
+    pk: campaign_id
+    columns: [campaign_id, restaurant_id, restaurant_name, city, cuisine, rating, rating_tier, rollout_wave, city_launch_date, start_date, end_date, start_week, end_week, cpc_bid_inr, daily_budget_inr, objective, ended_early]
+  dim_date_city:
+    pk: [date, city]
+    columns: [date, city, dataset_week, iso_week, week_start_date, week_end_date, rollout_wave, city_launch_date, is_post_city_launch, rain_mm, rain_bucket, is_festival, festival_name, is_kolkata_outage_day]
+  fct_orders:
+    pk: order_id
+    columns: [order_id, restaurant_id, customer_id, city, order_ts, order_date, order_epoch, dataset_week, iso_week, platform, app_version, payment_method, items_value_inr, delivery_fee_inr, discount_inr, gross_value_inr, net_customer_paid_inr, status, is_delivered]
+  fct_ad_clicks:
+    pk: click_id
+    columns: [click_id, campaign_id, restaurant_id, customer_id, city, click_ts, click_date, click_epoch, dataset_week, cost_inr, platform, is_pre_start, is_offhours_click]
+  fct_campaign_daily:
+    pk: [campaign_id, date]
+    columns: [campaign_id, date, restaurant_id, city, cuisine, rollout_wave, objective, dataset_week, impressions, viewable_impressions, clicks, offhours_clicks, spend_inr, daily_budget_inr, budget_utilization_ratio, excess_spend_inr, is_overspend_gt100, is_overspend_gt105, is_pre_start]
+  fct_sessions:
+    pk: [city, date, platform, app_version]
+    columns: [city, date, dataset_week, platform, app_version, sessions, is_kolkata_740_bug_window]
+  bridge_click_attribution:
+    pk: [click_id, order_id]
+    columns: [click_id, campaign_id, order_id, customer_id, restaurant_id, city, click_ts, order_ts, hours_to_order, in_1h, in_24h, in_48h, in_72h, in_7d, is_offhours_click, is_pre_start, status, is_delivered, items_value_inr, gross_value_inr, net_customer_paid_inr, is_new_to_restaurant_order, is_last_touch_24h, is_last_touch_72h, is_last_touch_7d]
+  mart_restaurant_weekly:
+    pk: [restaurant_id, dataset_week]
+    columns: [restaurant_id, dataset_week, iso_week, week_start_date, week_end_date, city, cuisine, rating, rating_tier, avg_item_price, rollout_wave, city_launch_date, ever_ran_boost, campaign_id, objective, daily_budget_inr, cpc_bid_inr, campaign_ended_early, order_attempts, delivered_orders, cancelled_orders, payment_failed_orders, gmv_items_inr, gmv_gross_inr, gmv_net_inr, aov_inr, impressions, viewable_impressions, ad_clicks, ad_spend_inr, overspend_days_gt105, is_campaign_active, active_days_in_week, weekly_rain_mm, festival_days, is_post_city_launch, is_kolkata_wk21]
+
+dimensions:
+  city:
+    canonical_values: [Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad, Jaipur, Kolkata, Mumbai, Pune]
+    aliases:
+      new delhi: Delhi
+      calcutta: Kolkata
+      bombay: Mumbai
+      bangalore: Bengaluru
+  cuisine:
+    values: [Biryani, Chinese, Desserts, Healthy, North Indian, Pizza, South Indian, Street Food]
+  platform:
+    values: [android, ios, web]
+  payment_method:
+    values: [UPI, card, COD, wallet]
+  status:
+    values: [delivered, cancelled, payment_failed]
+  objective:
+    values: [orders, visibility]
+  rating_tier:
+    values: ["[3.0, 3.8)", "[3.8, 4.2)", "[4.2, 5.0]"]
+
+metrics:
+  gmv:
+    description: "Total food items value of deduplicated delivered orders (INR). Excludes delivery fees, cancellations, and payment failures."
+    sql: "SUM(CASE WHEN is_delivered = 1 THEN items_value_inr ELSE 0 END)"
+    table: fct_orders
+  gross_gmv:
+    description: "Delivered items_value_inr + delivery_fee_inr."
+    sql: "SUM(CASE WHEN is_delivered = 1 THEN gross_value_inr ELSE 0 END)"
+    table: fct_orders
+  net_gmv:
+    description: "Delivered items_value_inr + delivery_fee_inr - discount_inr."
+    sql: "SUM(CASE WHEN is_delivered = 1 THEN net_customer_paid_inr ELSE 0 END)"
+    table: fct_orders
+  orders:
+    description: "Count of delivered orders (unique order_id)."
+    sql: "SUM(is_delivered)"
+    table: fct_orders
+  aov:
+    description: "Average food items value per delivered order (INR)."
+    sql: "AVG(CASE WHEN is_delivered = 1 THEN items_value_inr END)"
+    table: fct_orders
+  ad_spend:
+    description: "Total INR billed to restaurants for Boost clicks (includes 368 pre-start clicks for billing parity)."
+    sql: "SUM(cost_inr)"
+    table: fct_ad_clicks
+  ctr:
+    description: "Click-through rate using served impressions (viewable CTR reported as sensitivity)."
+    sql: "SUM(clicks) * 1.0 / NULLIF(SUM(impressions), 0)"
+    table: fct_campaign_daily
+  viewable_ctr:
+    description: "Click-through rate using viewable impressions."
+    sql: "SUM(clicks) * 1.0 / NULLIF(SUM(viewable_impressions), 0)"
+    table: fct_campaign_daily
+  conversion_rate_24h:
+    description: "Share of Boost clicks followed by a same-restaurant delivered order within 24 hours."
+    tables: [fct_ad_clicks, bridge_click_attribution]
+    anti_fanout: "GROUP BY click_id before averaging or summing"
+  roas_sales_24h:
+    description: "Attributed delivered items_value_inr (24h, same-restaurant, last-touch deduplicated) / total ad spend. Reproduces Sales 3x claim (3.1243x). NOT causal."
+    tables: [bridge_click_attribution, fct_ad_clicks]
+    anti_fanout: "Filter is_last_touch_24h = 1 AND is_delivered = 1"
+  incremental_roas:
+    description: "Causal incremental GMV / ad spend estimated via staggered rollout DiD / TWFE (excludes Kolkata Wk 21 outage)."
+    verified_range: "0.31x - 0.69x"
+    headline_twfe: 0.693
+    headline_twfe_ci95: [0.5282, 0.8577]
+    w1_vs_w2_did: 0.4018
+    market_itt: 0.4839
+  cancellation_rate:
+    description: "Cancelled order attempts divided by total deduplicated order attempts."
+    sql: "SUM(CASE WHEN status = 'cancelled' THEN 1.0 ELSE 0 END) / COUNT(*)"
+    table: fct_orders
+  payment_failure_rate:
+    description: "Payment-failed order attempts divided by total deduplicated order attempts."
+    sql: "SUM(CASE WHEN status = 'payment_failed' THEN 1.0 ELSE 0 END) / COUNT(*)"
+    table: fct_orders
+  overspend_days_gt105:
+    description: "Campaign-days where daily spend exceeded 105% of configured daily_budget_inr."
+    sql: "SUM(is_overspend_gt105)"
+    table: fct_campaign_daily
+  sessions:
+    description: "Total app/web sessions."
+    sql: "SUM(sessions)"
+    table: fct_sessions
+
+guardrails:
+  read_only: true
+  allowed_roots: [SELECT, WITH]
+  blocked_keywords: [INSERT, UPDATE, DELETE, DROP, ALTER, CREATE, TRUNCATE, REPLACE, ATTACH, DETACH, VACUUM, REINDEX, PRAGMA, COPY, EXPORT, LOAD_EXTENSION]
+  max_rows: 200
+  timeout_ms: 8000
+  ambiguity_triggers:
+    - "Unqualified 'ROAS' without window or causal vs sales/attributed"
+    - "Unqualified 'best' / 'top' / 'worst' entity without a metric"
+    - "Relative time ('last week', 'last month', 'yesterday', 'today', 'recent')"
+    - "Vague performance question without specifying a KPI"
+
+few_shot_sql:
+  - question: "What was total GMV over the six months?"
+    sql: "SELECT ROUND(SUM(items_value_inr), 2) AS gmv_inr FROM fct_orders WHERE is_delivered = 1;"
+  - question: "What is the overall CTR of Boost?"
+    sql: "SELECT SUM(clicks) * 1.0 / SUM(impressions) AS ctr_served FROM fct_campaign_daily;"
+  - question: "What is the ROAS of Boost the way sales measures it?"
+    sql: "SELECT (SELECT SUM(items_value_inr) FROM bridge_click_attribution WHERE is_last_touch_24h = 1 AND is_delivered = 1) / (SELECT SUM(cost_inr) FROM fct_ad_clicks) AS roas_24h;"
+  - question: "Which city has the highest CTR?"
+    sql: "SELECT city, SUM(clicks) * 1.0 / SUM(impressions) AS ctr_served FROM fct_campaign_daily GROUP BY city ORDER BY ctr_served DESC LIMIT 9;"
+  - question: "What was the UPI payment failure rate on Android 7.4.0 in Kolkata in week 21?"
+    sql: "SELECT SUM(CASE WHEN status='payment_failed' THEN 1.0 ELSE 0 END) / COUNT(*) AS pf_rate FROM fct_orders WHERE city='Kolkata' AND platform='android' AND app_version='7.4.0' AND payment_method='UPI' AND dataset_week=21;"
+  - question: "How many distinct customers clicked an ad and ordered from that restaurant within 24h?"
+    sql: "SELECT COUNT(DISTINCT customer_id) AS distinct_customers FROM bridge_click_attribution WHERE in_24h = 1 AND is_delivered = 1;"

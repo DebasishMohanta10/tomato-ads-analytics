@@ -22,7 +22,7 @@ End-to-end, zero-dependency (**Python 3.13 stdlib + SQLite 3.46 + vanilla intera
 | **M2 — 15 Business Questions** | 15 | [`analysis/sql/q01.sql`](analysis/sql/q01.sql)..`q15.sql`, [`analysis/q01_q15_answers.md`](analysis/q01_q15_answers.md) | **`15/15` SQL parity assertions PASS** |
 | **M3 — Incrementality** | 20 | [`analysis/run_m3_incrementality.py`](analysis/run_m3_incrementality.py), [`analysis/m3_incrementality_report.md`](analysis/m3_incrementality_report.md) | **4 clean estimators + 1,000-draw bootstrap CI + EB shrinkage** |
 | **M4 — Week-21 Root Cause** | 15 | [`analysis/run_m4_week21_root_cause.py`](analysis/run_m4_week21_root_cause.py), [`analysis/m4_week21_root_cause_report.md`](analysis/m4_week21_root_cause_report.md) | **`85.95%` completion decomposition + rain refutation** |
-| **M5 — Dual Dashboards** | 10 | [`app/server.py`](app/server.py), [`app/static/`](app/static/) (Ads Console + Restaurant Portal) | **Zero-login, interactive filters, `20/20` live HTTP tests PASS** |
+| **M5 — Dual Dashboards** | 10 | [`streamlit_app.py`](streamlit_app.py) (Streamlit Cloud) + [`app/server.py`](app/server.py) & [`app/static/`](app/static/) | **Zero-login, interactive filters, `22/22` live HTTP tests PASS** |
 | **M6 — AI Analyst (`/api/ask`)** | 18 | [`semantic/metrics.yaml`](semantic/metrics.yaml), [`semantic/guardrails.py`](semantic/guardrails.py), [`semantic/text_to_sql.py`](semantic/text_to_sql.py), [`docs/ai_eval_report.md`](docs/ai_eval_report.md) | **`20/20` official eval + `10/10` stress + `5/5` C-authorizer blocks** |
 | **M7 — 2-Page Readout & CFO Memo** | 10 | [`report/Tomato_Ads_Executive_Readout.pdf`](report/Tomato_Ads_Executive_Readout.pdf), [`report/executive_readout.html`](report/executive_readout.html), [`report/executive_readout.md`](report/executive_readout.md) | **Strictly 2 A4 pages (`%PDF-1.4`, `/Count 2`)** |
 | **Bonus (+30)** | +30 | [`analysis/run_bonus_modules.py`](analysis/run_bonus_modules.py), [`analysis/bonus_modules_report.md`](analysis/bonus_modules_report.md) | Optimiser **`+2.03%`** · Forecast **`1.37%` MAPE** · P0 alerts **`2026-08-24`** |
@@ -62,7 +62,11 @@ python3 semantic/eval_ai_analyst.py
 python3 report/generate_pdf.py
 python3 tests/test_live_api.py
 
-# 3. Launch unified dashboard + /api/ask API (http://localhost:8000)
+# 3a. Launch Streamlit Cloud Dashboard locally (matches share.streamlit.io)
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+
+# 3b. Or launch zero-dependency HTTP server + raw POST /api/ask API (http://localhost:8000)
 python3 app/server.py
 ```
 

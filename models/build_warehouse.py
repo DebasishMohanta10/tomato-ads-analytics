@@ -101,7 +101,7 @@ def build_warehouse(raw_dir: Path, db_path: Path, compact: bool = False) -> None
     conn.execute("PRAGMA journal_mode = OFF")
     conn.execute("PRAGMA synchronous = OFF")
     conn.execute("PRAGMA temp_store = MEMORY")
-    conn.execute("PRAGMA cache_size = -128000")
+    conn.execute("PRAGMA cache_size = -32000" if compact else "PRAGMA cache_size = -128000")
 
     try:
         print(f"=== Loading raw CSVs from {raw_dir} -> {db_path} ===")

@@ -380,17 +380,18 @@ class TomatoHandler(BaseHTTPRequestHandler):
 
     def do_GET(self) -> None:
         parsed = urllib.parse.urlparse(self.path)
-        route = parsed.path
+        raw_path = parsed.path
+        route = raw_path.rstrip("/") or "/"
         params = urllib.parse.parse_qs(parsed.query)
 
         if route in ("/", "/index.html"):
             return self._send_file(STATIC_DIR / "index.html")
-        if route in ("/report", "/report/"):
+        if route == "/report":
             return self._send_file(REPORT_DIR / "executive_readout.html")
         if route == "/report/pdf":
             return self._send_file(REPORT_DIR / "Tomato_Ads_Executive_Readout.pdf")
-        if route.startswith("/static/"):
-            rel = route[len("/static/"):]
+        if raw_path.startswith("/static/"):
+            rel = raw_path[len("/static/"):]
             if ".." in rel:
                 return self._send_json({"error": "Forbidden"}, status=403)
             return self._send_file(STATIC_DIR / rel)
@@ -434,7 +435,8 @@ class TomatoHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:
         parsed = urllib.parse.urlparse(self.path)
-        if parsed.path != "/api/ask":
+        route = parsed.path.rstrip("/") or "/"
+        if route != "/api/ask":
             return self._send_json({"error": f"Unknown POST endpoint: {parsed.path}"}, status=404)
         length = int(self.headers.get("Content-Length", "0"))
         try:
@@ -448,13 +450,23 @@ class TomatoHandler(BaseHTTPRequestHandler):
         return self._send_json(result, status=200)
 
 
+class ReusableThreadingHTTPServer(ThreadingHTTPServer):
+    allow_reuse_address = True
+
+
 def create_server(host: str = "0.0.0.0", port: int = 8000) -> ThreadingHTTPServer:
-    return ThreadingHTTPServer((host, port), TomatoHandler)
+    return ReusableThreadingHTTPServer((host, port), TomatoHandler)
 
 
 def main() -> None:
     port = int(os.environ.get("PORT", "8000"))
-    server = create_server(host="0.0.0.0", port=port)
+    try:
+        server = create_server(host="0.0.0.0", port=port)
+    except OSError as exc:
+        if exc.errno == 98:
+            print(f"ERROR: Port {port} is already in use by another process. Run with: PORT=8080 python3 app/server.py", file=sys.stderr)
+            sys.exit(1)
+        raise
     print(f"Tomato Ads Analytics server listening on http://localhost:{port} (zero login, POST /api/ask enabled)")
     try:
         server.serve_forever()

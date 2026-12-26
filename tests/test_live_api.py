@@ -52,6 +52,12 @@ def main() -> None:
         hj = json.loads(body)
         assert st == 200 and hj["status"] == "ok" and hj["db_ready"] is True
         checks += 1
+        st, body = _get(base, "/health/")
+        assert st == 200 and json.loads(body)["status"] == "ok"
+        checks += 1
+        st, r_slash = _post_json(base, "/api/ask/", {"question": "What was total GMV over the six months?"})
+        assert st == 200 and abs(r_slash["value"] - 440228493.0) < 1
+        checks += 1
         st, body = _get(base, "/report")
         assert st == 200 and b"CFO Memo" in body
         checks += 1

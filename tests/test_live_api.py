@@ -44,13 +44,19 @@ def main() -> None:
 
     checks = 0
     try:
-        # 1. Static & Health
+        # 1. Static, Health & 2-Page Readout Endpoints
         st, body = _get(base, "/")
         assert st == 200 and b"Tomato Ads Analytics" in body
         checks += 1
         st, body = _get(base, "/health")
         hj = json.loads(body)
         assert st == 200 and hj["status"] == "ok" and hj["db_ready"] is True
+        checks += 1
+        st, body = _get(base, "/report")
+        assert st == 200 and b"CFO Memo" in body
+        checks += 1
+        st, body = _get(base, "/report/pdf")
+        assert st == 200 and body.startswith(b"%PDF-1.4") and b"/Count 2" in body
         checks += 1
 
         # 2. Ads Console (unfiltered & filtered)

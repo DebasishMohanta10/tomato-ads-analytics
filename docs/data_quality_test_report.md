@@ -1,8 +1,8 @@
 # Data Quality & Observability Test Report (Milestone M1)
 
-- **Generated (UTC):** `2026-12-26T21:27:09.143456+00:00`
+- **Generated (UTC):** `2026-12-26T22:12:34.681103+00:00`
 - **Warehouse DB:** `data/processed/tomato_ads.db` (read-only verification)
-- **Runtime:** `3.81s`
+- **Runtime:** `3.63s`
 - **Error-Severity Tests:** **`87/87` PASSED**, **`0` FAILED**
 - **Observability Warning Checks:** **`4`** (surfacing known planted production anomalies)
 

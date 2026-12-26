@@ -90,7 +90,7 @@ def verify_iso_week_identity() -> None:
         assert d.isocalendar()[1] == ds_wk + 14, f"ISO week mismatch on {d}"
 
 
-def build_warehouse(raw_dir: Path, db_path: Path) -> None:
+def build_warehouse(raw_dir: Path, db_path: Path, compact: bool = False) -> None:
     t0 = time.time()
     verify_iso_week_identity()
     db_path.parent.mkdir(parents=True, exist_ok=True)
@@ -175,9 +175,16 @@ def build_warehouse(raw_dir: Path, db_path: Path) -> None:
         conn.execute("ANALYZE")
         conn.commit()
 
-        # Drop raw & staging? Keep them for full lineage & auditability inside SQLite!
+        if compact:
+            print("\n=== Compact mode: dropping raw_* and stg_* tables & vacuuming ===")
+            for table_name, _ in RAW_TABLES:
+                conn.execute(f'DROP TABLE IF EXISTS "{table_name}"')
+            for sql_file in STAGING_MODELS:
+                conn.execute(f'DROP TABLE IF EXISTS "{Path(sql_file).stem}"')
+            conn.commit()
+            conn.execute("VACUUM")
         size_mb = db_path.stat().st_size / (1024 * 1024)
-        print(f"\nBUILD COMPLETE in {time.time() - t0:.2f}s | DB size: {size_mb:.1f} MB")
+        print(f"\nBUILD COMPLETE in {time.time() - t0:.2f}s | DB size: {size_mb:.1f} MB (compact={compact})")
     finally:
         conn.close()
 
@@ -186,8 +193,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Build Tomato Ads SQLite analytical warehouse.")
     parser.add_argument("--raw-dir", type=Path, default=DEFAULT_RAW_DIR)
     parser.add_argument("--db-path", type=Path, default=DEFAULT_DB_PATH)
+    parser.add_argument("--compact", action="store_true", help="Drop raw_* and stg_* tables and VACUUM for smaller cloud container images.")
     args = parser.parse_args()
-    build_warehouse(args.raw_dir, args.db_path)
+    build_warehouse(args.raw_dir, args.db_path, compact=args.compact)
 
 
 if __name__ == "__main__":

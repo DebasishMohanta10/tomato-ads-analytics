@@ -1,0 +1,14 @@
+.git
+.github
+data/raw/*.csv
+data/processed/*.db
+data/processed/*.db-*
+*.zip
+__pycache__
+*.py[cod]
+.venv
+venv
+.env
+.env.*
+node_modules
+.DS_Store

@@ -1,0 +1,440 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 11747 >>
+stream
+BT /F2 7.2 Tf 0.860 0.150 0.150 rg 36.0 804.8 Td (CONFIDENTIAL  |  EXECUTIVE DECISION MEMORANDUM) Tj ET
+BT /F2 16.5 Tf 0.060 0.090 0.160 rg 36.0 783.5 Td (CFO Memo: Boost Ads Incrementality Audit) Tj ET
+BT /F2 7.8 Tf 0.350 0.420 0.500 rg 461.5 798.2 Td (India AI Open  |  Round 2) Tj ET
+BT /F1 7.4 Tf 0.350 0.420 0.500 rg 451.7 786.6 Td (Data Analyst \(Gen AI\) - Scale) Tj ET
+q 0.860 0.150 0.150 RG 2.00 w
+36.0 774.0 m 559.0 774.0 l S Q
+0.940 0.960 0.980 rg
+0.780 0.830 0.890 RG 0.70 w
+36.0 736.0 523.0 30.0 re B
+BT /F2 6.2 Tf 0.350 0.420 0.500 rg 46.0 754.8 Td (TO) Tj ET
+BT /F2 7.8 Tf 0.060 0.090 0.160 rg 46.0 743.2 Td (CFO, VP Ads & VP Eng) Tj ET
+BT /F2 6.2 Tf 0.350 0.420 0.500 rg 176.0 754.8 Td (FROM) Tj ET
+BT /F2 7.8 Tf 0.060 0.090 0.160 rg 176.0 743.2 Td (Debasish, Data Analytics) Tj ET
+BT /F2 6.2 Tf 0.350 0.420 0.500 rg 306.0 754.8 Td (DATE) Tj ET
+BT /F2 7.8 Tf 0.060 0.090 0.160 rg 306.0 743.2 Td (December 2026) Tj ET
+BT /F2 6.2 Tf 0.350 0.420 0.500 rg 436.0 754.8 Td (DATA WINDOW) Tj ET
+BT /F2 7.8 Tf 0.060 0.090 0.160 rg 436.0 743.2 Td (Apr 6 - Oct 4, 2026 \(IST\)) Tj ET
+0.996 0.949 0.949 rg
+0.980 0.650 0.650 RG 0.70 w
+36.0 664.0 523.0 62.0 re B
+0.860 0.150 0.150 rg
+36.0 664.0 4.0 62.0 re f
+BT /F2 7.2 Tf 0.600 0.110 0.110 rg 48.0 711.8 Td (EXECUTIVE VERDICT) Tj ET
+BT /F1 8.0 Tf 0.060 0.090 0.160 rg 48.0 700.0 Td (Boost is NOT a 3x incremental growth engine. Sales's 3.1243x figure measures 24-hour last-touch) Tj ET
+BT /F1 8.0 Tf 0.060 0.090 0.160 rg 48.0 689.2 Td (attributed GMV \(Rs. 24.29M / Rs. 7.77M\). Across 4 clean staggered-rollout causal estimators,) Tj ET
+BT /F1 8.0 Tf 0.060 0.090 0.160 rg 48.0 678.4 Td (true incremental ROAS \(iROAS\) is 0.31x-0.69x -- meaning 78%-87% of attributed orders were) Tj ET
+BT /F1 8.0 Tf 0.060 0.090 0.160 rg 48.0 667.6 Td (organic. Do NOT kill Boost \(zero cannibalization of non-adopters, p = 0.44\); reprice CPCs,) Tj ET
+BT /F1 8.0 Tf 0.060 0.090 0.160 rg 48.0 656.8 Td (retarget discovery segments, cap over-billing, and guard payment releases.) Tj ET
+0.940 0.960 0.980 rg
+0.780 0.830 0.890 RG 0.70 w
+36.0 606.0 124.0 48.0 re B
+BT /F2 6.2 Tf 0.350 0.420 0.500 rg 44.0 640.8 Td (SALES 24H ROAS) Tj ET
+BT /F2 12.5 Tf 0.060 0.090 0.160 rg 44.0 623.5 Td (3.12x) Tj ET
+BT /F1 6.4 Tf 0.350 0.420 0.500 rg 44.0 612.6 Td (Rs. 24.29M attr \(not causal\)) Tj ET
+0.996 0.949 0.949 rg
+0.980 0.650 0.650 RG 0.70 w
+169.0 606.0 124.0 48.0 re B
+BT /F2 6.2 Tf 0.350 0.420 0.500 rg 177.0 640.8 Td (CLEAN CAUSAL iROAS) Tj ET
+BT /F2 12.5 Tf 0.720 0.110 0.110 rg 177.0 623.5 Td (0.40-0.69x) Tj ET
+BT /F1 6.4 Tf 0.350 0.420 0.500 rg 177.0 612.6 Td (TWFE 0.693x [0.53, 0.86]) Tj ET
+0.996 0.949 0.949 rg
+0.980 0.650 0.650 RG 0.70 w
+302.0 606.0 124.0 48.0 re B
+BT /F2 6.2 Tf 0.350 0.420 0.500 rg 310.0 640.8 Td (EARLY CHURN RATE) Tj ET
+BT /F2 12.5 Tf 0.720 0.110 0.110 rg 310.0 623.5 Td (18.7%) Tj ET
+BT /F1 6.4 Tf 0.350 0.420 0.500 rg 310.0 612.6 Td (77 / 411 stopped pre-Oct 4) Tj ET
+0.996 0.949 0.949 rg
+0.980 0.650 0.650 RG 0.70 w
+435.0 606.0 124.0 48.0 re B
+BT /F2 6.2 Tf 0.350 0.420 0.500 rg 443.0 640.8 Td (OVER-BILLED >105% CAP) Tj ET
+BT /F2 12.5 Tf 0.720 0.110 0.110 rg 443.0 623.5 Td (Rs. 66,763) Tj ET
+BT /F1 6.4 Tf 0.350 0.420 0.500 rg 443.0 612.6 Td (1,084 days | max 1.81x) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 36.0 582.8 Td (1. ROAS TRUTH TABLE -- NAIVE METRICS VS. CLEAN CAUSAL ESTIMATORS) Tj ET
+q 0.780 0.830 0.890 RG 0.60 w
+36.0 579.0 m 559.0 579.0 l S Q
+0.940 0.960 0.980 rg
+36.0 557.0 523.0 18.0 re f
+BT /F2 6.9 Tf 0.350 0.420 0.500 rg 40.0 563.1 Td (Estimator / Specification) Tj ET
+BT /F2 6.9 Tf 0.350 0.420 0.500 rg 232.0 563.1 Td (Validity) Tj ET
+BT /F2 6.9 Tf 0.350 0.420 0.500 rg 344.0 563.1 Td (Inc. GMV) Tj ET
+BT /F2 6.9 Tf 0.350 0.420 0.500 rg 412.0 563.1 Td (Spend) Tj ET
+BT /F2 6.9 Tf 0.350 0.420 0.500 rg 474.0 563.1 Td (ROAS \(95% CI\)) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 40.0 544.9 Td (Sales Last-Touch 24h \(Descriptive\)) Tj ET
+BT /F1 6.9 Tf 0.350 0.420 0.500 rg 232.0 545.1 Td (Not causal \(organic\)) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 344.0 544.9 Td (Rs. 24.29M) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 412.0 544.9 Td (Rs. 7.77M) Tj ET
+BT /F2 7.0 Tf 0.060 0.090 0.160 rg 474.0 545.0 Td (3.124x) Tj ET
+q 0.900 0.920 0.950 RG 0.40 w
+36.0 539.0 m 559.0 539.0 l S Q
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 40.0 526.9 Td (Naive W2 DiD vs Never-Adopters*) Tj ET
+BT /F1 6.9 Tf 0.350 0.420 0.500 rg 232.0 527.1 Td (FAILS PT \(p=0.00033\)) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 344.0 526.9 Td (Rs. 3.53M) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 412.0 526.9 Td (Rs. 2.88M) Tj ET
+BT /F1 7.0 Tf 0.060 0.090 0.160 rg 474.0 527.0 Td (1.224x [0.96,1.49]) Tj ET
+q 0.900 0.920 0.950 RG 0.40 w
+36.0 521.0 m 559.0 521.0 l S Q
+0.996 0.957 0.957 rg
+36.0 503.0 523.0 18.0 re f
+BT /F2 7.1 Tf 0.060 0.090 0.160 rg 40.0 508.9 Td (1. W1 vs Not-Yet-Treated W2 \(Wk9-16\)) Tj ET
+BT /F1 6.9 Tf 0.350 0.420 0.500 rg 232.0 509.1 Td (CLEAN \(PT p=0.656\)) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 344.0 508.9 Td (Rs. 0.77M) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 412.0 508.9 Td (Rs. 1.91M) Tj ET
+BT /F2 7.0 Tf 0.720 0.110 0.110 rg 474.0 509.0 Td (0.402x [0.10,0.71]) Tj ET
+q 0.900 0.920 0.950 RG 0.40 w
+36.0 503.0 m 559.0 503.0 l S Q
+0.996 0.957 0.957 rg
+36.0 485.0 523.0 18.0 re f
+BT /F2 7.1 Tf 0.060 0.090 0.160 rg 40.0 490.9 Td (2. Reverse DiD: W2 Act vs W1 Act) Tj ET
+BT /F1 6.9 Tf 0.350 0.420 0.500 rg 232.0 491.1 Td (CLEAN \(adopters only\)) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 344.0 490.9 Td (Rs. 1.27M) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 412.0 490.9 Td (Rs. 2.36M) Tj ET
+BT /F2 7.0 Tf 0.720 0.110 0.110 rg 474.0 491.0 Td (0.536x [0.22,0.85]) Tj ET
+q 0.900 0.920 0.950 RG 0.40 w
+36.0 485.0 m 559.0 485.0 l S Q
+0.996 0.957 0.957 rg
+36.0 467.0 523.0 18.0 re f
+BT /F2 7.1 Tf 0.060 0.090 0.160 rg 40.0 472.9 Td (3. Pooled Adopters TWFE \(411x26\)) Tj ET
+BT /F1 6.9 Tf 0.350 0.420 0.500 rg 232.0 473.1 Td (CLEAN \(headline\)) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 344.0 472.9 Td (Rs. 5.39M) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 412.0 472.9 Td (Rs. 7.77M) Tj ET
+BT /F2 7.0 Tf 0.720 0.110 0.110 rg 474.0 473.0 Td (0.693x [0.53,0.86]) Tj ET
+q 0.900 0.920 0.950 RG 0.40 w
+36.0 467.0 m 559.0 467.0 l S Q
+0.996 0.957 0.957 rg
+36.0 449.0 523.0 18.0 re f
+BT /F2 7.1 Tf 0.060 0.090 0.160 rg 40.0 454.9 Td (4. City Market ITT \(All W1 vs W2\)) Tj ET
+BT /F1 6.9 Tf 0.350 0.420 0.500 rg 232.0 455.1 Td (CLEAN \(PT p=0.743\)) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 344.0 454.9 Td (Rs. 0.92M) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 412.0 454.9 Td (Rs. 1.91M) Tj ET
+BT /F2 7.0 Tf 0.720 0.110 0.110 rg 474.0 455.0 Td (0.484x [0.01,0.96]) Tj ET
+q 0.900 0.920 0.950 RG 0.40 w
+36.0 449.0 m 559.0 449.0 l S Q
+0.940 0.992 0.956 rg
+36.0 431.0 523.0 18.0 re f
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 40.0 436.9 Td (5. Cannibalization \(W1 vs W2 NA\)) Tj ET
+BT /F1 6.9 Tf 0.350 0.420 0.500 rg 232.0 437.1 Td (CLEAN \(no spillover\)) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 344.0 436.9 Td (+Rs. 0.26M) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 412.0 436.9 Td (Rs. 0) Tj ET
+BT /F1 7.0 Tf 0.060 0.090 0.160 rg 474.0 437.0 Td (p=0.44 \(no loss\)) Tj ET
+q 0.900 0.920 0.950 RG 0.40 w
+36.0 431.0 m 559.0 431.0 l S Q
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 36.0 408.8 Td (2. FINANCIAL, ADVERTISER-CHURN & DATA INTEGRITY EXPOSURE) Tj ET
+q 0.780 0.830 0.890 RG 0.60 w
+36.0 405.0 m 559.0 405.0 l S Q
+0.940 0.960 0.980 rg
+0.780 0.830 0.890 RG 0.70 w
+36.0 315.0 255.0 84.0 re B
+BT /F2 7.8 Tf 0.060 0.090 0.160 rg 46.0 384.2 Td (Advertiser Churn & Renewal Risk) Tj ET
+BT /F1 7.4 Tf 0.120 0.160 0.230 rg 46.0 371.6 Td (On Rs. 7.77M ad spend, Boost generated Rs.) Tj ET
+BT /F1 7.4 Tf 0.120 0.160 0.230 rg 46.0 361.4 Td (3.1M-5.4M incremental GMV \(well below 1.0x GMV) Tj ET
+BT /F1 7.4 Tf 0.120 0.160 0.230 rg 46.0 351.2 Td (breakeven, worse on gross margin\). 77 of 411) Tj ET
+BT /F1 7.4 Tf 0.120 0.160 0.230 rg 46.0 341.0 Td (partners \(18.7%\) already halted campaigns before) Tj ET
+BT /F1 7.4 Tf 0.120 0.160 0.230 rg 46.0 330.8 Td (Oct 4. Selling Boost as '3x ROAS' creates major) Tj ET
+BT /F1 7.4 Tf 0.120 0.160 0.230 rg 46.0 320.6 Td (Wave 2 renewal and trust risk.) Tj ET
+0.940 0.960 0.980 rg
+0.780 0.830 0.890 RG 0.70 w
+304.0 315.0 255.0 84.0 re B
+BT /F2 7.8 Tf 0.060 0.090 0.160 rg 314.0 384.2 Td (9 Planted Production Anomalies Audited) Tj ET
+BT /F1 7.4 Tf 0.120 0.160 0.230 rg 314.0 371.6 Td (1,084 campaign-days billed >105% of daily cap) Tj ET
+BT /F1 7.4 Tf 0.120 0.160 0.230 rg 314.0 361.4 Td (\(Rs. 66,763 excess; max CMP0132 1.81x\). 368) Tj ET
+BT /F1 7.4 Tf 0.120 0.160 0.230 rg 314.0 351.2 Td (pre-start clicks \(Rs. 3,561\). 17,518 off-hours) Tj ET
+BT /F1 7.4 Tf 0.120 0.160 0.230 rg 314.0 341.0 Td (clicks \(00-07h\) show 99.94% 72h conv vs 4.56%) Tj ET
+BT /F1 7.4 Tf 0.120 0.160 0.230 rg 314.0 330.8 Td (daytime. 1,200 dup orders, 369 city aliases &) Tj ET
+BT /F1 7.4 Tf 0.120 0.160 0.230 rg 314.0 320.6 Td (397 blank customer_ids cleaned in staging.) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 36.0 292.8 Td (3. WEEK-21 KOLKATA DIP -- ENGINEERING BUG, NOT RAIN) Tj ET
+q 0.780 0.830 0.890 RG 0.60 w
+36.0 289.0 m 559.0 289.0 l S Q
+BT /F1 7.8 Tf 0.120 0.160 0.230 rg 36.0 274.2 Td (Kolkata GMV fell -Rs. 396,176 \(-20.91%\) from Wk 20 \(Rs. 1,895,020\) to Wk 21 \(Rs. 1,498,844\).) Tj ET
+BT /F1 7.8 Tf 0.120 0.160 0.230 rg 36.0 263.2 Td (Log-additive GMV decomposition proves 85.95% \(-Rs. 340,525\) came from order completion rate \(94.92% ->) Tj ET
+BT /F1 7.8 Tf 0.120 0.160 0.230 rg 36.0 252.2 Td (77.59%\). Android release 7.4.0 \(Kolkata only, Aug 24-29\) spiked UPI payment_failed to 64.47% \(606/940\)) Tj ET
+BT /F1 7.8 Tf 0.120 0.160 0.230 rg 36.0 241.2 Td (vs 1.24% on 7.3.5 and 1.92% on hotfix 7.4.1 \(Aug 30\). Direct loss: Rs. 326,960-Rs. 338,577 \(~575) Tj ET
+BT /F1 7.8 Tf 0.120 0.160 0.230 rg 36.0 230.2 Td (orders\). Rain \(240.7mm\) is a red herring: across 9 cities rain INCREASES orders \(+0.47 ord/mm, p =) Tj ET
+BT /F1 7.8 Tf 0.120 0.160 0.230 rg 36.0 219.2 Td (0.0032\). All-India GMV appeared up \(+Rs. 114,736 / +0.67%\) only because Raksha Bandhan \(Aug 28\) lifted) Tj ET
+BT /F1 7.8 Tf 0.120 0.160 0.230 rg 36.0 208.2 Td (5 other cities \(+Rs. 612,367\).) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 36.0 182.8 Td (4. VERIFIED 15 BUSINESS QUESTIONS SUMMARY \(RECONCILED TO SQL\)) Tj ET
+q 0.780 0.830 0.890 RG 0.60 w
+36.0 179.0 m 559.0 179.0 l S Q
+0.940 0.960 0.980 rg
+0.780 0.830 0.890 RG 0.70 w
+36.0 87.0 523.0 86.0 re B
+BT /F1 6.8 Tf 0.060 0.090 0.160 rg 46.0 158.2 Td (Q1 Total GMV \(deliv items\): Rs. 440,228,493   |   Q2 Restaurants ran Boost: 411   |   Q3 CTR: 2.2937% served / 3.5242% view) Tj ET
+BT /F1 6.8 Tf 0.060 0.090 0.160 rg 46.0 145.9 Td (Q4 Click->Order \(24h deliv\): 5.2484%   |   Q5 Total Ad Spend: Rs. 7,774,394.02 \(avg CPC Rs. 9.66\)   |   Q6 Sales ROAS: 3.1243x) Tj ET
+BT /F1 6.8 Tf 0.060 0.090 0.160 rg 46.0 133.8 Td (Q7 Highest CTR city: Ahmedabad \(3.3280%\)   |   Q8 Best conv cuisine: Pizza \(5.9735%\)   |   Q9 Post-launch AOV diff: -Rs. 0.36*) Tj ET
+BT /F1 6.8 Tf 0.060 0.090 0.160 rg 46.0 121.5 Td (Q10 Kolkata lowest wk: Wk 21 \(-Rs. 396,176 / -20.91%\)   |   Q11 Cancelled: 3.95%  |  Payment failed: 1.59%) Tj ET
+BT /F1 6.8 Tf 0.060 0.090 0.160 rg 46.0 109.4 Td (Q12 Top spender: RCHE093 \(Rs. 40,783.67\)   |   Q13 Top 10% share: 18.83% \(top 41; 19.26% top 42\)) Tj ET
+BT /F1 6.8 Tf 0.060 0.090 0.160 rg 46.0 97.2 Td (Q14 All-India Wk21 vs 20: +Rs. 114,736 \(+0.67%; ISO: -0.71%\)   |   Q15 Distinct click+order cust \(24h deliv\): 34,483) Tj ET
+q 0.780 0.830 0.890 RG 0.50 w
+36.0 46.0 m 559.0 46.0 l S Q
+BT /F1 7.0 Tf 0.350 0.420 0.500 rg 36.0 32.0 Td (Tomato Ads Analytics  |  Page 1 of 2 -- Standalone CFO Memo) Tj ET
+BT /F1 7.0 Tf 0.350 0.420 0.500 rg 394.5 32.0 Td (87/87 Data Tests PASS  |  15/15 SQL Parity PASS) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 12409 >>
+stream
+BT /F2 7.2 Tf 0.860 0.150 0.150 rg 36.0 804.8 Td (EVIDENCE & OPERATIONAL ROADMAP) Tj ET
+BT /F2 16.5 Tf 0.060 0.090 0.160 rg 36.0 783.5 Td (Pricing, Targeting & Engineering Action Plan) Tj ET
+BT /F2 7.8 Tf 0.350 0.420 0.500 rg 449.8 798.2 Td (Staggered DiD + Bonus Models) Tj ET
+BT /F1 7.4 Tf 0.350 0.420 0.500 rg 459.1 786.6 Td (Tomato Ads Scale Submission) Tj ET
+q 0.860 0.150 0.150 RG 2.00 w
+36.0 774.0 m 559.0 774.0 l S Q
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG 0.70 w
+36.0 616.0 255.0 148.0 re B
+BT /F2 7.8 Tf 0.060 0.090 0.160 rg 46.0 749.2 Td (Chart 1: Sales ROAS vs. Clean Causal iROAS) Tj ET
+q 0.350 0.420 0.500 RG 0.70 w
+54.0 642.0 m 280.0 642.0 l S Q
+q 0.920 0.580 0.050 RG 0.90 w
+[3 2] 0 d
+54.0 669.0 m 280.0 669.0 l S Q
+BT /F2 5.8 Tf 0.720 0.420 0.020 rg 238.4 671.2 Td (1.0x breakeven) Tj ET
+0.920 0.580 0.050 rg
+62.0 642.0 26.0 84.2 re f
+BT /F2 6.2 Tf 0.060 0.090 0.160 rg 67.2 729.0 Td (3.12x) Tj ET
+BT /F1 6.0 Tf 0.350 0.420 0.500 rg 61.5 632.0 Td (Sales 24h) Tj ET
+0.550 0.360 0.880 rg
+106.0 642.0 26.0 32.9 re f
+BT /F2 6.2 Tf 0.060 0.090 0.160 rg 111.2 677.7 Td (1.22x) Tj ET
+BT /F1 6.0 Tf 0.350 0.420 0.500 rg 110.0 632.0 Td (Naive*) Tj ET
+0.860 0.150 0.150 rg
+150.0 642.0 26.0 18.6 re f
+BT /F2 6.2 Tf 0.060 0.090 0.160 rg 155.2 663.4 Td (0.69x) Tj ET
+BT /F1 6.0 Tf 0.350 0.420 0.500 rg 157.0 632.0 Td (TWFE) Tj ET
+0.860 0.150 0.150 rg
+194.0 642.0 26.0 13.0 re f
+BT /F2 6.2 Tf 0.060 0.090 0.160 rg 199.2 657.8 Td (0.48x) Tj ET
+BT /F1 6.0 Tf 0.350 0.420 0.500 rg 196.5 632.0 Td (Mkt ITT) Tj ET
+0.860 0.150 0.150 rg
+238.0 642.0 26.0 10.8 re f
+BT /F2 6.2 Tf 0.060 0.090 0.160 rg 243.2 655.6 Td (0.40x) Tj ET
+BT /F1 6.0 Tf 0.350 0.420 0.500 rg 243.5 632.0 Td (W1vW2) Tj ET
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG 0.70 w
+304.0 616.0 255.0 148.0 re B
+BT /F2 7.8 Tf 0.060 0.090 0.160 rg 314.0 749.2 Td (Chart 2: Cuisine iROAS \(Conversion != Lift!\)) Tj ET
+q 0.350 0.420 0.500 RG 0.70 w
+316.0 656.0 m 548.0 656.0 l S Q
+0.090 0.640 0.290 rg
+320.0 656.0 19.0 72.2 re f
+BT /F2 5.4 Tf 0.060 0.090 0.160 rg 324.1 730.8 Td (0.88) Tj ET
+BT /F1 5.6 Tf 0.350 0.420 0.500 rg 323.9 646.4 Td (Hlth) Tj ET
+0.090 0.640 0.290 rg
+348.0 656.0 19.0 66.4 re f
+BT /F2 5.4 Tf 0.060 0.090 0.160 rg 352.1 725.0 Td (0.81) Tj ET
+BT /F1 5.6 Tf 0.350 0.420 0.500 rg 351.9 646.4 Td (Chin) Tj ET
+0.090 0.640 0.290 rg
+376.0 656.0 19.0 61.5 re f
+BT /F2 5.4 Tf 0.060 0.090 0.160 rg 380.1 720.1 Td (0.75) Tj ET
+BT /F1 5.6 Tf 0.350 0.420 0.500 rg 379.9 646.4 Td (Biry) Tj ET
+0.010 0.520 0.780 rg
+404.0 656.0 19.0 41.8 re f
+BT /F2 5.4 Tf 0.060 0.090 0.160 rg 408.1 700.4 Td (0.51) Tj ET
+BT /F1 5.6 Tf 0.350 0.420 0.500 rg 407.9 646.4 Td (Dess) Tj ET
+0.010 0.520 0.780 rg
+432.0 656.0 19.0 24.6 re f
+BT /F2 5.4 Tf 0.060 0.090 0.160 rg 436.1 683.2 Td (0.30) Tj ET
+BT /F1 5.6 Tf 0.350 0.420 0.500 rg 435.9 646.4 Td (NInd) Tj ET
+0.010 0.520 0.780 rg
+460.0 656.0 19.0 18.9 re f
+BT /F2 5.4 Tf 0.060 0.090 0.160 rg 464.1 677.5 Td (0.23) Tj ET
+BT /F1 5.6 Tf 0.350 0.420 0.500 rg 463.9 646.4 Td (SInd) Tj ET
+0.860 0.150 0.150 rg
+488.0 653.0 19.0 3.0 re f
+BT /F2 5.4 Tf 0.860 0.150 0.150 rg 490.8 644.6 Td (-0.01) Tj ET
+BT /F1 5.6 Tf 0.350 0.420 0.500 rg 490.5 658.4 Td (Pizza) Tj ET
+0.860 0.150 0.150 rg
+516.0 651.9 19.0 4.1 re f
+BT /F2 5.4 Tf 0.860 0.150 0.150 rg 518.8 643.5 Td (-0.05) Tj ET
+BT /F1 5.6 Tf 0.350 0.420 0.500 rg 519.9 658.4 Td (Strt) Tj ET
+1.000 1.000 1.000 rg
+0.780 0.830 0.890 RG 0.70 w
+36.0 494.0 523.0 112.0 re B
+BT /F2 7.8 Tf 0.060 0.090 0.160 rg 46.0 591.2 Td (Chart 3: Kolkata Daily Payment Failure Rate \(Aug 21 - Sep 1, 2026\) -- Android 7.4.0 Outage & 7.4.1 Hotfix) Tj ET
+q 0.350 0.420 0.500 RG 0.60 w
+58.0 518.0 m 540.0 518.0 l S Q
+q 0.900 0.920 0.950 RG 0.50 w
+58.0 578.0 m 540.0 578.0 l S Q
+BT /F1 5.8 Tf 0.350 0.420 0.500 rg 45.3 575.2 Td (28%) Tj ET
+BT /F1 5.8 Tf 0.350 0.420 0.500 rg 48.2 515.2 Td (0%) Tj ET
+0.090 0.640 0.290 rg
+66.0 518.0 22.0 3.0 re f
+BT /F1 5.4 Tf 0.060 0.090 0.160 rg 71.6 523.6 Td (1.4%) Tj ET
+BT /F1 5.7 Tf 0.350 0.420 0.500 rg 71.3 508.3 Td (8/21) Tj ET
+0.090 0.640 0.290 rg
+106.0 518.0 22.0 2.4 re f
+BT /F1 5.4 Tf 0.060 0.090 0.160 rg 111.6 523.0 Td (1.1%) Tj ET
+BT /F1 5.7 Tf 0.350 0.420 0.500 rg 111.3 508.3 Td (8/22) Tj ET
+0.090 0.640 0.290 rg
+146.0 518.0 22.0 2.1 re f
+BT /F1 5.4 Tf 0.060 0.090 0.160 rg 151.6 522.7 Td (1.0%) Tj ET
+BT /F1 5.7 Tf 0.350 0.420 0.500 rg 151.3 508.3 Td (8/23) Tj ET
+0.860 0.150 0.150 rg
+186.0 518.0 22.0 20.4 re f
+BT /F2 5.4 Tf 0.860 0.150 0.150 rg 191.6 541.0 Td (9.5%) Tj ET
+BT /F1 5.7 Tf 0.350 0.420 0.500 rg 191.3 508.3 Td (8/24) Tj ET
+0.860 0.150 0.150 rg
+226.0 518.0 22.0 51.0 re f
+BT /F2 5.4 Tf 0.860 0.150 0.150 rg 230.2 571.6 Td (23.8%) Tj ET
+BT /F1 5.7 Tf 0.350 0.420 0.500 rg 231.3 508.3 Td (8/25) Tj ET
+0.860 0.150 0.150 rg
+266.0 518.0 22.0 49.8 re f
+BT /F2 5.4 Tf 0.860 0.150 0.150 rg 270.2 570.4 Td (23.2%) Tj ET
+BT /F1 5.7 Tf 0.350 0.420 0.500 rg 271.3 508.3 Td (8/26) Tj ET
+0.860 0.150 0.150 rg
+306.0 518.0 22.0 54.4 re f
+BT /F2 5.4 Tf 0.860 0.150 0.150 rg 310.2 575.1 Td (25.4%) Tj ET
+BT /F1 5.7 Tf 0.350 0.420 0.500 rg 311.3 508.3 Td (8/27) Tj ET
+0.860 0.150 0.150 rg
+346.0 518.0 22.0 50.8 re f
+BT /F2 5.4 Tf 0.860 0.150 0.150 rg 350.2 571.4 Td (23.7%) Tj ET
+BT /F1 5.7 Tf 0.350 0.420 0.500 rg 351.3 508.3 Td (8/28) Tj ET
+0.860 0.150 0.150 rg
+386.0 518.0 22.0 54.6 re f
+BT /F2 5.4 Tf 0.860 0.150 0.150 rg 390.2 575.2 Td (25.5%) Tj ET
+BT /F1 5.7 Tf 0.350 0.420 0.500 rg 391.3 508.3 Td (8/29) Tj ET
+0.090 0.640 0.290 rg
+426.0 518.0 22.0 3.3 re f
+BT /F1 5.4 Tf 0.060 0.090 0.160 rg 431.6 523.9 Td (1.5%) Tj ET
+BT /F1 5.7 Tf 0.350 0.420 0.500 rg 431.3 508.3 Td (8/30) Tj ET
+0.090 0.640 0.290 rg
+466.0 518.0 22.0 2.5 re f
+BT /F1 5.4 Tf 0.060 0.090 0.160 rg 471.6 523.1 Td (1.2%) Tj ET
+BT /F1 5.7 Tf 0.350 0.420 0.500 rg 471.3 508.3 Td (8/31) Tj ET
+0.090 0.640 0.290 rg
+506.0 518.0 22.0 3.5 re f
+BT /F1 5.4 Tf 0.060 0.090 0.160 rg 511.6 524.1 Td (1.6%) Tj ET
+BT /F1 5.7 Tf 0.350 0.420 0.500 rg 512.7 508.3 Td (9/1) Tj ET
+BT /F2 6.2 Tf 0.860 0.150 0.150 rg 213.1 580.8 Td (Android 7.4.0 live \(Aug 24-29: UPI 64.47% fail\)) Tj ET
+BT /F2 6.0 Tf 0.090 0.640 0.290 rg 424.0 550.0 Td (7.4.1 fix Aug 30) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 36.0 468.8 Td (5. FOUR QUANTIFIED PRICING, TARGETING & ENGINEERING RECOMMENDATIONS) Tj ET
+q 0.780 0.830 0.890 RG 0.60 w
+36.0 465.0 m 559.0 465.0 l S Q
+0.940 0.960 0.980 rg
+0.780 0.830 0.890 RG 0.70 w
+36.0 406.0 523.0 52.0 re B
+0.010 0.520 0.780 rg
+36.0 406.0 3.5 52.0 re f
+BT /F2 8.0 Tf 0.060 0.090 0.160 rg 46.0 444.0 Td (1. Reprice Boost CPC \(Rs. 9.66 -> Rs. 4.50-5.50\)) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 46.0 432.9 Td (Lower average CPC or introduce Pay-per-New-Customer pricing \(floor bids for returning buyers who) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 46.0 423.3 Td (already convert organically at 6.87%\).) Tj ET
+BT /F2 7.0 Tf 0.060 0.450 0.220 rg 46.0 412.0 Td (Impact: At Rs. 4.80 CPC, TWFE iROAS flips 0.69x -> 1.39x GMV \(+100% ROI\), curbing 18.7% early churn.) Tj ET
+0.940 0.960 0.980 rg
+0.780 0.830 0.890 RG 0.70 w
+36.0 347.0 523.0 52.0 re B
+0.010 0.520 0.780 rg
+36.0 347.0 3.5 52.0 re f
+BT /F2 8.0 Tf 0.060 0.090 0.160 rg 46.0 385.0 Td (2. Retarget Discovery Cohorts) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 46.0 373.9 Td (Shift sales & credits AWAY from 4.2+ rating \(0.26x\), visibility \(0.33x\), Pizza \(-0.01x\), and Street) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 46.0 364.3 Td (Food \(-0.05x\) TOWARD [3.8,4.2\) rating \(0.62x\), orders \(0.43x\), Healthy/Chinese/Biryani \(0.75-0.88x\)) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 46.0 354.7 Td (and Rs. 800/day tier \(0.88x\).) Tj ET
+BT /F2 7.0 Tf 0.060 0.450 0.220 rg 46.0 344.2 Td (Impact: Bonus Budget Optimiser \(+-50% cap\) lifts incremental GMV +Rs. 61,585 \(+2.03%\) on fixed spend.) Tj ET
+0.940 0.960 0.980 rg
+0.780 0.830 0.890 RG 0.70 w
+36.0 288.0 523.0 52.0 re B
+0.010 0.520 0.780 rg
+36.0 288.0 3.5 52.0 re f
+BT /F2 8.0 Tf 0.060 0.090 0.160 rg 46.0 326.0 Td (3. Fix Billing Caps & Dual Reporting) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 46.0 314.9 Td (Enforce hard server-side pacing caps \(<=102%\), issue Rs. 66,763 goodwill credit for >105% overages,) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 46.0 305.3 Td (ship dual Attributed + Incremental metrics in Partner Portal, and audit 17,518 off-hours clicks) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 46.0 295.7 Td (\(00-07h\).) Tj ET
+BT /F2 7.0 Tf 0.060 0.450 0.220 rg 46.0 285.2 Td (Impact: Eliminates 1,084 over-billing events and restores trust before Wave 2 renewals.) Tj ET
+0.940 0.960 0.980 rg
+0.780 0.830 0.890 RG 0.70 w
+36.0 229.0 523.0 52.0 re B
+0.010 0.520 0.780 rg
+36.0 229.0 3.5 52.0 re f
+BT /F2 8.0 Tf 0.060 0.090 0.160 rg 46.0 267.0 Td (4. Payment Canary & P0 Rollback Guardrails) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 46.0 255.9 Td (Mandate staged 1% -> 10% -> 100% cross-city canary rollouts with automated P0 auto-rollback when) Tj ET
+BT /F1 7.1 Tf 0.060 0.090 0.160 rg 46.0 246.3 Td (any app_version x payment_method exceeds 15% failure rate \(n >= 50\).) Tj ET
+BT /F2 7.0 Tf 0.060 0.450 0.220 rg 46.0 235.0 Td (Impact: Prevents Rs. 327K-396K/wk outages; fires on Aug 24 \(5 days early, 0 false alarms\).) Tj ET
+BT /F2 9.2 Tf 0.060 0.090 0.160 rg 36.0 204.8 Td (6. SEGMENT HETEROGENEITY SNAPSHOT \(W1 VS. NOT-YET-TREATED W2, WK 9-16\)) Tj ET
+q 0.780 0.830 0.890 RG 0.60 w
+36.0 201.0 m 559.0 201.0 l S Q
+0.940 0.960 0.980 rg
+36.0 180.0 523.0 17.0 re f
+BT /F2 6.8 Tf 0.350 0.420 0.500 rg 40.0 185.2 Td (Dimension) Tj ET
+BT /F2 6.8 Tf 0.350 0.420 0.500 rg 130.0 185.2 Td (Top Segment) Tj ET
+BT /F2 6.8 Tf 0.350 0.420 0.500 rg 260.0 185.2 Td (iROAS \(95% CI\)) Tj ET
+BT /F2 6.8 Tf 0.350 0.420 0.500 rg 355.0 185.2 Td (Weakest Segment) Tj ET
+BT /F2 6.8 Tf 0.350 0.420 0.500 rg 470.0 185.2 Td (iROAS \(95% CI\)) Tj ET
+BT /F2 7.0 Tf 0.060 0.090 0.160 rg 40.0 169.0 Td (Objective) Tj ET
+BT /F1 6.9 Tf 0.060 0.090 0.160 rg 130.0 169.1 Td (orders \(n=139/178\)) Tj ET
+BT /F2 6.9 Tf 0.090 0.640 0.290 rg 260.0 169.1 Td (0.43x [0.08, 0.78]) Tj ET
+BT /F1 6.9 Tf 0.060 0.090 0.160 rg 355.0 169.1 Td (visibility \(n=34/60\)) Tj ET
+BT /F1 6.9 Tf 0.860 0.150 0.150 rg 470.0 169.1 Td (0.33x [-0.30, 0.97]) Tj ET
+q 0.900 0.920 0.950 RG 0.40 w
+36.0 164.0 m 559.0 164.0 l S Q
+BT /F2 7.0 Tf 0.060 0.090 0.160 rg 40.0 153.0 Td (Rating Tier) Tj ET
+BT /F1 6.9 Tf 0.060 0.090 0.160 rg 130.0 153.1 Td ([3.8, 4.2\) \(n=66/81\)) Tj ET
+BT /F2 6.9 Tf 0.090 0.640 0.290 rg 260.0 153.1 Td (0.62x [0.16, 1.08]) Tj ET
+BT /F1 6.9 Tf 0.060 0.090 0.160 rg 355.0 153.1 Td ([4.2, 5.0] \(n=97/139\)) Tj ET
+BT /F1 6.9 Tf 0.860 0.150 0.150 rg 470.0 153.1 Td (0.26x [-0.17, 0.68]) Tj ET
+q 0.900 0.920 0.950 RG 0.40 w
+36.0 148.0 m 559.0 148.0 l S Q
+BT /F2 7.0 Tf 0.060 0.090 0.160 rg 40.0 137.0 Td (Daily Budget) Tj ET
+BT /F1 6.9 Tf 0.060 0.090 0.160 rg 130.0 137.1 Td (Rs. 800/day \(n=34/60\)) Tj ET
+BT /F2 6.9 Tf 0.090 0.640 0.290 rg 260.0 137.1 Td (0.88x [0.16, 1.60]) Tj ET
+BT /F1 6.9 Tf 0.060 0.090 0.160 rg 355.0 137.1 Td (Rs. 300/day \(n=36/49\)) Tj ET
+BT /F1 6.9 Tf 0.860 0.150 0.150 rg 470.0 137.1 Td (0.15x [-0.64, 0.93]) Tj ET
+q 0.900 0.920 0.950 RG 0.40 w
+36.0 132.0 m 559.0 132.0 l S Q
+BT /F2 7.0 Tf 0.060 0.090 0.160 rg 40.0 121.0 Td (Wave 1 City) Tj ET
+BT /F1 6.9 Tf 0.060 0.090 0.160 rg 130.0 121.1 Td (Bengaluru \(n=42/238\)) Tj ET
+BT /F2 6.9 Tf 0.090 0.640 0.290 rg 260.0 121.1 Td (0.56x [0.09, 1.03]) Tj ET
+BT /F1 6.9 Tf 0.060 0.090 0.160 rg 355.0 121.1 Td (Hyderabad \(n=44/238\)) Tj ET
+BT /F1 6.9 Tf 0.860 0.150 0.150 rg 470.0 121.1 Td (0.25x [-0.22, 0.71]) Tj ET
+q 0.900 0.920 0.950 RG 0.40 w
+36.0 116.0 m 559.0 116.0 l S Q
+0.940 0.992 0.956 rg
+0.530 0.940 0.670 RG 0.70 w
+36.0 60.0 523.0 46.0 re B
+BT /F2 7.2 Tf 0.080 0.420 0.200 rg 46.0 91.8 Td (BONUS FORECAST & PRODUCTION VERIFICATION SUMMARY) Tj ET
+BT /F1 6.8 Tf 0.060 0.090 0.160 rg 46.0 80.2 Td (6-Week GMV Forecast \(Wk 27-32, Kol Wk 21 imputed\): 1.37% backtest MAPE on Wk 22-26 with 80%/95% CIs.) Tj ET
+BT /F1 6.8 Tf 0.060 0.090 0.160 rg 46.0 70.5 Td (Engineering QA: 87/87 Data Tests PASS | 15/15 SQL Parity PASS | 20/20 AI Eval + 10/10 Stress + 5/5) Tj ET
+BT /F1 6.8 Tf 0.060 0.090 0.160 rg 46.0 60.9 Td (C-Authorizer Blocks | 90-Day Plan: 10% geo-holdout + Rs. 4.80 CPC A/B test.) Tj ET
+q 0.780 0.830 0.890 RG 0.50 w
+36.0 46.0 m 559.0 46.0 l S Q
+BT /F1 7.0 Tf 0.350 0.420 0.500 rg 36.0 32.0 Td (Tomato Ads Analytics  |  Page 2 of 2 -- Evidence, Recommendations & Roadmap) Tj ET
+BT /F1 7.0 Tf 0.350 0.420 0.500 rg 377.0 32.0 Td (Live Dashboard + POST /api/ask  |  Reproducible Repo) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000012125 00000 n 
+0000012261 00000 n 
+0000024722 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+24858
+%%EOF

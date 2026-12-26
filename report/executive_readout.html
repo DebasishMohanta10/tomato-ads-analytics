@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tomato Ads Executive Readout &amp; CFO Memo (2 Pages)</title>
+  <style>
+    @page { size: A4; margin: 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      color: #0f172a; background: #e2e8f0; line-height: 1.38; font-size: 9.2pt;
+    }
+    .print-bar {
+      max-width: 210mm; margin: 12px auto 0; display: flex; justify-content: space-between; align-items: center;
+      background: #0f172a; color: #f8fafc; padding: 8px 14px; border-radius: 8px; font-size: 9pt;
+    }
+    .print-bar button, .print-bar a {
+      background: #ef4444; color: #fff; border: none; border-radius: 6px; padding: 6px 12px;
+      font-weight: 700; cursor: pointer; text-decoration: none; font-size: 8.5pt; margin-left: 8px;
+    }
+    .print-bar a.sec { background: #334155; }
+    .page {
+      width: 210mm; min-height: 297mm; background: #fff; margin: 12px auto;
+      padding: 13mm 14mm; box-shadow: 0 6px 24px rgba(15, 23, 42, 0.16);
+      page-break-after: always; position: relative;
+    }
+    .page:last-of-type { page-break-after: auto; }
+    .memo-head {
+      border-bottom: 2.5px solid #dc2626; padding-bottom: 8px; margin-bottom: 10px;
+      display: flex; justify-content: space-between; align-items: flex-end;
+    }
+    .memo-head h1 { font-size: 16pt; color: #0f172a; letter-spacing: -0.02em; }
+    .memo-tag { font-size: 7.8pt; font-weight: 700; text-transform: uppercase; color: #dc2626; letter-spacing: 0.08em; }
+    .memo-meta { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; font-size: 8pt; background: #f8fafc; border: 1px solid #cbd5e1; padding: 6px 10px; border-radius: 6px; margin-bottom: 10px; }
+    .memo-meta strong { color: #334155; display: block; font-size: 7pt; text-transform: uppercase; }
+    .verdict {
+      background: #fef2f2; border-left: 4px solid #dc2626; padding: 9px 12px; border-radius: 0 6px 6px 0;
+      margin-bottom: 11px; font-size: 9.1pt;
+    }
+    .verdict strong { color: #991b1b; }
+    h2 { font-size: 10.6pt; color: #0f172a; border-bottom: 1px solid #cbd5e1; padding-bottom: 2px; margin: 10px 0 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 8pt; margin-bottom: 8px; }
+    th, td { padding: 4.5px 6px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; font-size: 7.4pt; text-transform: uppercase; color: #334155; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    tr.hi td { background: #fef2f2; font-weight: 700; }
+    tr.ok td { background: #f0fdf4; font-weight: 700; }
+    .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 10px; }
+    .kbox { border: 1px solid #cbd5e1; border-radius: 6px; padding: 7px 9px; background: #f8fafc; }
+    .kbox .lbl { font-size: 6.9pt; text-transform: uppercase; font-weight: 700; color: #475569; }
+    .kbox .val { font-size: 13pt; font-weight: 800; color: #0f172a; margin-top: 1px; }
+    .kbox .sub { font-size: 7pt; color: #64748b; }
+    .kbox.red { border-color: #fca5a5; background: #fef2f2; }
+    .kbox.red .val { color: #b91c1c; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 8px; }
+    .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+    .chart-card { border: 1px solid #cbd5e1; border-radius: 6px; padding: 7px; background: #fff; }
+    .chart-card .ctitle { font-size: 7.8pt; font-weight: 700; color: #1e293b; margin-bottom: 3px; }
+    .chart-card svg { width: 100%; height: auto; display: block; }
+    .qstrip { font-size: 7.1pt; line-height: 1.45; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; padding: 6px 9px; color: #334155; }
+    .action-box { border: 1px solid #cbd5e1; border-radius: 6px; padding: 7px 10px; background: #f8fafc; margin-bottom: 7px; }
+    .action-box strong { color: #0f172a; }
+    .pfoot { position: absolute; bottom: 8mm; left: 14mm; right: 14mm; display: flex; justify-content: space-between; font-size: 7pt; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 4px; }
+    @media print {
+      body { background: #fff; }
+      .print-bar { display: none; }
+      .page { margin: 0; box-shadow: none; width: auto; min-height: auto; padding: 2mm; }
+    }
+  </style>
+</head>
+<body>
+  <div class="print-bar">
+    <span><strong>Tomato Ads Executive Readout</strong> — Strictly 2 A4 Pages (Page 1: CFO Memo · Page 2: Evidence &amp; Action Plan)</span>
+    <div>
+      <a class="sec" href="/">← Back to Dashboard</a>
+      <a class="sec" href="/report/pdf">Download PDF</a>
+      <button onclick="window.print()">Print / Save PDF</button>
+    </div>
+  </div>
+
+  <!-- ==================== PAGE 1: CFO MEMO ==================== -->
+  <section class="page">
+    <div class="memo-head">
+      <div>
+        <div class="memo-tag">Confidential · Executive Decision Memorandum</div>
+        <h1>CFO Memo: Boost Ads Incrementality Audit</h1>
+      </div>
+      <div style="text-align:right;font-size:8pt;color:#475569;">
+        <strong>India AI Open · Round 2</strong><br/>Data Analyst (Gen AI) · Scale
+      </div>
+    </div>
+
+    <div class="memo-meta">
+      <div><strong>To</strong>CFO, VP Ads &amp; VP Eng</div>
+      <div><strong>From</strong>Debasish, Data Analytics</div>
+      <div><strong>Date</strong>December 2026</div>
+      <div><strong>Data Window</strong>Apr 6 – Oct 4, 2026 (IST)</div>
+    </div>
+
+    <div class="verdict">
+      <strong>Executive Verdict:</strong> Boost is <strong>NOT a 3× incremental growth engine</strong>. Sales's <strong>3.12×</strong> figure measures 24-hour last-touch attributed GMV (₹24.29M ÷ ₹7.77M). Using the staggered rollout as a natural experiment, <strong>true causal incremental ROAS (iROAS) is 0.31×–0.69×</strong> — meaning <strong>78%–87% of attributed orders were organic</strong>. <strong>Do not kill Boost</strong> (it drives real new orders with zero cannibalization, <em>p = 0.44</em>); <strong>reprice, retarget, fix budget caps, and add payment release guardrails immediately</strong>.
+    </div>
+
+    <div class="kpi-row">
+      <div class="kbox"><div class="lbl">Sales 24h ROAS</div><div class="val">3.12×</div><div class="sub">₹24.29M attributed (not causal)</div></div>
+      <div class="kbox red"><div class="lbl">Clean Causal iROAS</div><div class="val">0.40–0.69×</div><div class="sub">TWFE 0.693× [0.53, 0.86]</div></div>
+      <div class="kbox red"><div class="lbl">Early Advertiser Churn</div><div class="val">18.7%</div><div class="sub">77 / 411 stopped pre-Oct 4</div></div>
+      <div class="kbox red"><div class="lbl">Over-Billed &gt;105% Cap</div><div class="val">₹66,763</div><div class="sub">1,084 days · max 1.81×</div></div>
+    </div>
+
+    <h2>1. ROAS Truth Table — Why Naive Metrics Over-Claim by 2× to 5×</h2>
+    <table>
+      <thead>
+        <tr><th>Estimator / Specification</th><th>Causal Validity</th><th class="num">Total Inc. GMV</th><th class="num">Spend</th><th class="num">ROAS / iROAS (95% CI)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Sales Last-Touch 24h (Descriptive)</td><td>Not causal (organic overlap)</td><td class="num">₹24,289,200</td><td class="num">₹7,774,394</td><td class="num"><strong>3.124×</strong></td></tr>
+        <tr><td>Naive DiD: W2 Adopters vs Never-Adopters (excl. Kol)</td><td>FAILS Parallel Trends (<em>p</em> = 0.00033)</td><td class="num">₹3,526,233</td><td class="num">₹2,880,626</td><td class="num">1.224× [0.96, 1.49]</td></tr>
+        <tr class="hi"><td>1. W1 Adopters vs Not-Yet-Treated W2 (Wk 9–16)</td><td>CLEAN (PT <em>p</em> = 0.656)</td><td class="num">₹765,842</td><td class="num">₹1,905,953</td><td class="num">0.402× [0.10, 0.71]</td></tr>
+        <tr class="hi"><td>2. Reverse DiD: W2 Active vs W1 Active (excl. Kol)</td><td>CLEAN (adopters only)</td><td class="num">₹1,267,176</td><td class="num">₹2,362,780</td><td class="num">0.536× [0.22, 0.85]</td></tr>
+        <tr class="hi"><td>3. Pooled Adopters-Only TWFE (411 × 26 wks)</td><td>CLEAN (headline, excl. Kol Wk 21)</td><td class="num">₹5,387,479</td><td class="num">₹7,774,394</td><td class="num">0.693× [0.53, 0.86]</td></tr>
+        <tr class="hi"><td>4. City-Level Market ITT (All W1 vs All W2)</td><td>CLEAN (PT <em>p</em> = 0.743, macro)</td><td class="num">₹922,348</td><td class="num">₹1,905,953</td><td class="num">0.484× [0.01, 0.96]</td></tr>
+        <tr class="ok"><td>5. Cannibalization Test (W1 vs W2 Never-Adopters)</td><td>CLEAN (zero negative spillover)</td><td class="num">+₹258,582</td><td class="num">₹0</td><td class="num"><em>p</em> = 0.44 (no loss)</td></tr>
+      </tbody>
+    </table>
+
+    <h2>2. Financial, Trust &amp; Legal Exposure</h2>
+    <div class="two-col">
+      <div class="action-box">
+        <strong>Advertiser Renewal &amp; Churn Risk:</strong> Across ₹7.77M billed in 6 months, Boost delivered only <strong>₹3.1M–₹5.4M incremental GMV</strong> (~₹2.4M–₹4.7M below breakeven GMV, worse on restaurant gross margin). Already <strong>77 of 411 partners (18.7%)</strong> ended campaigns early before Oct 4. Continuing to pitch "3× ROAS" risks mass churn and reputational blowback.
+      </div>
+      <div class="action-box">
+        <strong>Billing &amp; Pipeline Defects Found (9 Anomalies):</strong> <strong>1,084 campaign-days</strong> exceeded 105% of daily budget caps (₹66,763.20 excess; worst: <code>CMP0132</code> ₹543 vs ₹300 = <strong>1.81×</strong>); <strong>368 clicks (₹3,561)</strong> billed 1–3 days pre-start; <strong>17,518 off-hours clicks (00–07h)</strong> showed 99.94% 72h conv vs 4.56% daytime (pipeline audit required); 1,200 dup orders &amp; 369 city aliases cleaned.
+      </div>
+    </div>
+
+    <h2>3. Week-21 Kolkata Outage Summary (Not Rain — An Engineering Bug)</h2>
+    <p style="font-size:8.4pt;margin-bottom:8px;">
+      Kolkata GMV plunged <strong>−₹396,176 (−20.91%)</strong> from Wk 20 (₹1.895M) to Wk 21 (₹1.499M). Multiplicative log decomposition traces <strong>85.95% (−₹340,525)</strong> to order <strong>completion rate</strong> (94.92% → 77.59%). Android release <strong>7.4.0</strong> — deployed exclusively in Kolkata on Aug 24–29 — spiked <strong>UPI payment failures to 64.47% (606 / 940)</strong> vs <strong>1.24%</strong> on 7.3.5 and <strong>1.92%</strong> after the Aug 30 hotfix (7.4.1). Direct lost GMV: <strong>₹326,960–₹338,577</strong> (~575 orders). Heavy rain (240.7 mm) is a <strong>red herring</strong>: across 9 cities, rain <em>raises</em> orders (+0.47 ord/mm, <em>p</em> = 0.0032). All-India GMV looked flat (<strong>+₹114,736 / +0.67%</strong>) only because <strong>Raksha Bandhan (Aug 28)</strong> lifted 5 other cities.
+    </p>
+
+    <h2>4. Verified Key Metrics Strip (All 15 Business Questions · Reconciled to SQL)</h2>
+    <div class="qstrip">
+      <strong>Q1</strong> Total GMV: <strong>₹440,228,493</strong> (deliv items) · <strong>Q2</strong> Boost rests: <strong>411</strong> · <strong>Q3</strong> CTR: <strong>2.29%</strong> served / <strong>3.52%</strong> view · <strong>Q4</strong> Click→Order (24h deliv): <strong>5.25%</strong> · <strong>Q5</strong> Spend: <strong>₹7,774,394</strong> (₹9.66 CPC) · <strong>Q6</strong> Sales ROAS: <strong>3.1243×</strong> · <strong>Q7</strong> Top CTR city: <strong>Ahmedabad (3.33%)</strong> · <strong>Q8</strong> Best conv cuisine: <strong>Pizza (5.97%)</strong> · <strong>Q9</strong> Post-launch AOV diff: <strong>−₹0.36</strong> (Simpson's paradox!) · <strong>Q10</strong> Kolkata low: <strong>Wk 21 (−₹396,176 / −20.91%)</strong> · <strong>Q11</strong> Cancelled / Failed: <strong>3.95% / 1.59%</strong> · <strong>Q12</strong> Top spender: <strong>RCHE093 (₹40,784)</strong> · <strong>Q13</strong> Top 10% share: <strong>18.83%</strong> (top 41) · <strong>Q14</strong> All-India Wk21 vs 20: <strong>+0.67% (+₹114,736)</strong> · <strong>Q15</strong> Distinct click+order cust (24h deliv): <strong>34,483</strong>.
+    </div>
+
+    <div class="pfoot">
+      <span>Tomato Ads Analytics · Page 1 of 2 — Standalone CFO Memo</span>
+      <span>Verified via SQLite Star Schema (87/87 Data Tests PASS) · Zero Approximations</span>
+    </div>
+  </section>
+
+  <!-- ==================== PAGE 2: EVIDENCE & ACTION PLAN ==================== -->
+  <section class="page">
+    <div class="memo-head">
+      <div>
+        <div class="memo-tag">Evidence &amp; Operational Roadmap</div>
+        <h1>Pricing, Targeting &amp; Engineering Action Plan</h1>
+      </div>
+      <div style="text-align:right;font-size:8pt;color:#475569;">
+        <strong>Repricing · Targeting · Guardrails</strong><br/>Backed by Staggered DiD &amp; Bonus Models
+      </div>
+    </div>
+
+    <div class="three-col">
+      <!-- Chart 1: ROAS Reality Check -->
+      <div class="chart-card">
+        <div class="ctitle">1. ROAS Claim vs. Clean Causal iROAS</div>
+        <svg viewBox="0 0 210 130">
+          <line x1="28" y1="108" x2="202" y2="108" stroke="#cbd5e1"/>
+          <line x1="28" y1="78" x2="202" y2="78" stroke="#f59e0b" stroke-dasharray="3 2" stroke-width="1"/>
+          <text x="200" y="75" font-size="6" fill="#b45309" text-anchor="end">1.0× breakeven</text>
+          <rect x="34" y="14" width="24" height="94" rx="2" fill="#f59e0b"/>
+          <text x="46" y="11" font-size="6.5" font-weight="700" text-anchor="middle">3.12×</text>
+          <text x="46" y="119" font-size="6" text-anchor="middle" fill="#475569">Sales 24h</text>
+          <rect x="68" y="71" width="24" height="37" rx="2" fill="#a78bfa"/>
+          <text x="80" y="68" font-size="6.5" font-weight="700" text-anchor="middle">1.22×</text>
+          <text x="80" y="119" font-size="6" text-anchor="middle" fill="#475569">Naive DiD</text>
+          <rect x="102" y="87" width="24" height="21" rx="2" fill="#dc2626"/>
+          <line x1="114" y1="82" x2="114" y2="92" stroke="#0f172a" stroke-width="1"/>
+          <text x="114" y="79" font-size="6.5" font-weight="700" text-anchor="middle">0.69×</text>
+          <text x="114" y="119" font-size="6" text-anchor="middle" fill="#475569">TWFE</text>
+          <rect x="136" y="93" width="24" height="15" rx="2" fill="#dc2626"/>
+          <line x1="148" y1="79" x2="148" y2="107" stroke="#0f172a" stroke-width="1"/>
+          <text x="148" y="76" font-size="6.5" font-weight="700" text-anchor="middle">0.48×</text>
+          <text x="148" y="119" font-size="6" text-anchor="middle" fill="#475569">Mkt ITT</text>
+          <rect x="170" y="96" width="24" height="12" rx="2" fill="#dc2626"/>
+          <line x1="182" y1="87" x2="182" y2="105" stroke="#0f172a" stroke-width="1"/>
+          <text x="182" y="84" font-size="6.5" font-weight="700" text-anchor="middle">0.40×</text>
+          <text x="182" y="119" font-size="6" text-anchor="middle" fill="#475569">W1 v W2</text>
+        </svg>
+      </div>
+
+      <!-- Chart 2: Cuisine Paradox -->
+      <div class="chart-card">
+        <div class="ctitle">2. Cuisine iROAS (Conversion ≠ Lift!)</div>
+        <svg viewBox="0 0 210 130">
+          <line x1="22" y1="100" x2="202" y2="100" stroke="#94a3b8"/>
+          <rect x="26" y="21" width="17" height="79" rx="1.5" fill="#16a34a"/><text x="34.5" y="18" font-size="5.5" font-weight="700" text-anchor="middle">0.88</text><text x="34.5" y="111" font-size="5.5" text-anchor="middle">Hlth</text>
+          <rect x="48" y="27" width="17" height="73" rx="1.5" fill="#16a34a"/><text x="56.5" y="24" font-size="5.5" font-weight="700" text-anchor="middle">0.81</text><text x="56.5" y="111" font-size="5.5" text-anchor="middle">Chin</text>
+          <rect x="70" y="32" width="17" height="68" rx="1.5" fill="#16a34a"/><text x="78.5" y="29" font-size="5.5" font-weight="700" text-anchor="middle">0.75</text><text x="78.5" y="111" font-size="5.5" text-anchor="middle">Biry</text>
+          <rect x="92" y="54" width="17" height="46" rx="1.5" fill="#0284c7"/><text x="100.5" y="51" font-size="5.5" font-weight="700" text-anchor="middle">0.51</text><text x="100.5" y="111" font-size="5.5" text-anchor="middle">Dess</text>
+          <rect x="114" y="73" width="17" height="27" rx="1.5" fill="#0284c7"/><text x="122.5" y="70" font-size="5.5" font-weight="700" text-anchor="middle">0.30</text><text x="122.5" y="111" font-size="5.5" text-anchor="middle">N.Ind</text>
+          <rect x="136" y="79" width="17" height="21" rx="1.5" fill="#0284c7"/><text x="144.5" y="76" font-size="5.5" font-weight="700" text-anchor="middle">0.23</text><text x="144.5" y="111" font-size="5.5" text-anchor="middle">S.Ind</text>
+          <rect x="158" y="100" width="17" height="3" rx="1" fill="#dc2626"/><text x="166.5" y="119" font-size="5.5" font-weight="700" fill="#dc2626" text-anchor="middle">-0.01</text><text x="166.5" y="96" font-size="5.5" text-anchor="middle">Pizza</text>
+          <rect x="180" y="100" width="17" height="6" rx="1" fill="#dc2626"/><text x="188.5" y="121" font-size="5.5" font-weight="700" fill="#dc2626" text-anchor="middle">-0.05</text><text x="188.5" y="96" font-size="5.5" text-anchor="middle">Strt</text>
+        </svg>
+      </div>
+
+      <!-- Chart 3: Kolkata Daily Payment Fail % -->
+      <div class="chart-card">
+        <div class="ctitle">3. Kolkata Pay-Fail % (7.4.0 → 7.4.1 Fix)</div>
+        <svg viewBox="0 0 210 130">
+          <line x1="24" y1="106" x2="200" y2="106" stroke="#cbd5e1"/>
+          <line x1="24" y1="22" x2="200" y2="22" stroke="#f1f5f9"/>
+          <text x="21" y="25" font-size="5.5" text-anchor="end" fill="#64748b">28%</text>
+          <text x="21" y="108" font-size="5.5" text-anchor="end" fill="#64748b">0%</text>
+          <polyline fill="none" stroke="#dc2626" stroke-width="2"
+            points="28,102 43,103 58,103 73,77 88,35 103,36 118,30 133,35 148,30 163,101 178,102 193,101"/>
+          <text x="73" y="72" font-size="5.5" font-weight="700" fill="#b91c1c" text-anchor="middle">7.4.0</text>
+          <text x="163" y="95" font-size="5.5" font-weight="700" fill="#15803d" text-anchor="middle">7.4.1</text>
+          <text x="28" y="117" font-size="5.3" text-anchor="middle">8/21</text>
+          <text x="88" y="117" font-size="5.3" text-anchor="middle">8/25</text>
+          <text x="148" y="117" font-size="5.3" text-anchor="middle">8/29</text>
+          <text x="193" y="117" font-size="5.3" text-anchor="middle">9/1</text>
+        </svg>
+      </div>
+    </div>
+
+    <h2>5. Four Quantified Pricing, Targeting &amp; Engineering Recommendations</h2>
+    <table>
+      <thead>
+        <tr><th style="width:18%;">Recommendation</th><th style="width:48%;">Concrete Change</th><th style="width:20%;">Quantified Impact</th><th style="width:14%;">Owner / Timeline</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. Reprice Boost CPC</strong></td>
+          <td>Cut average CPC from <strong>₹9.66 → ₹4.50–₹5.50</strong> (or shift to hybrid Pay-per-New-Customer pricing; floor bid for returning diners who already convert organically at 6.87%).</td>
+          <td>At <strong>₹4.80 CPC</strong>, TWFE iROAS flips <strong>0.69× → 1.39× GMV</strong> (+100% ROI), cutting early churn (18.7%).</td>
+          <td>Pricing &amp; Finance<br/><em>Days 1–30</em></td>
+        </tr>
+        <tr>
+          <td><strong>2. Retarget Discovery Cohorts</strong></td>
+          <td>Shift sales &amp; promo credits <em>away</em> from 4.2+ rating (0.26×), <code>visibility</code> (0.33×), Pizza (−0.01×), and Street Food (−0.05×), <em>toward</em> <strong>[3.8, 4.2) rating (0.62×)</strong>, <strong><code>orders</code> (0.43×)</strong>, <strong>Healthy/Chinese/Biryani (0.75–0.88×)</strong>, and <strong>₹800/day tier (0.88×)</strong>.</td>
+          <td>Bonus Optimiser (±50% cap) lifts incremental GMV <strong>+₹61,585 (+2.03%)</strong> on fixed spend (EB-shrunk).</td>
+          <td>Ads Growth &amp; Sales<br/><em>Days 1–30</em></td>
+        </tr>
+        <tr>
+          <td><strong>3. Fix Billing Caps &amp; Transparency</strong></td>
+          <td>Enforce hard server-side pacing caps (≤102%), issue <strong>₹66,763 goodwill credit</strong> for &gt;105% overages, replace "3× ROAS" decks with dual Restaurant Portal metrics, and audit <code>00:00–07:59</code> clicks (17,518 rows).</td>
+          <td>Eliminates 1,084 over-billing events; restores partner trust prior to Wave 2 renewals.</td>
+          <td>Ads Platform &amp; Data Eng<br/><em>Days 1–14</em></td>
+        </tr>
+        <tr>
+          <td><strong>4. Payment Canary &amp; P0 Guardrails</strong></td>
+          <td>Require staged 1%→10%→100% cross-city canary rollouts with automated <strong>P0 auto-rollback</strong> when any <code>app_version × payment_method</code> exceeds 15% failure (<em>n</em> ≥ 50).</td>
+          <td>Prevents <strong>₹327K–₹396K/wk</strong> outages; catches 7.4.0 on <strong>Aug 24</strong> (5 days early, 0 false alarms).</td>
+          <td>Mobile &amp; SRE<br/><em>Immediate</em></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>6. Segment Heterogeneity Snapshot (W1 vs. Not-Yet-Treated W2, Wk 9–16)</h2>
+    <table>
+      <thead>
+        <tr><th>Dimension</th><th>Top Performing Segment</th><th class="num">iROAS (95% CI)</th><th>Weakest Segment</th><th class="num">iROAS (95% CI)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Objective</td><td><code>orders</code> (<em>n</em> = 139/178)</td><td class="num"><strong>0.43×</strong> [0.08, 0.78]</td><td><code>visibility</code> (<em>n</em> = 34/60)</td><td class="num">0.33× [−0.30, 0.97]</td></tr>
+        <tr><td>Rating Tier</td><td><code>[3.8, 4.2)</code> (<em>n</em> = 66/81)</td><td class="num"><strong>0.62×</strong> [0.16, 1.08]</td><td><code>[4.2, 5.0]</code> (<em>n</em> = 97/139)</td><td class="num">0.26× [−0.17, 0.68]</td></tr>
+        <tr><td>Daily Budget</td><td><code>₹800/day</code> (<em>n</em> = 34/60)</td><td class="num"><strong>0.88×</strong> [0.16, 1.60]</td><td><code>₹300/day</code> (<em>n</em> = 36/49)</td><td class="num">0.15× [−0.64, 0.93]</td></tr>
+        <tr><td>Wave 1 City</td><td><code>Bengaluru</code> (<em>n</em> = 42/238)</td><td class="num"><strong>0.56×</strong> [0.09, 1.03]</td><td><code>Hyderabad</code> (<em>n</em> = 44/238)</td><td class="num">0.25× [−0.22, 0.71]</td></tr>
+      </tbody>
+    </table>
+
+    <h2>7. Bonus Forecast, AI Analyst &amp; Verification Proof</h2>
+    <div class="two-col">
+      <div class="action-box">
+        <strong>6-Week Forecast (Wk 27–32, Oct 5 – Nov 15):</strong> OLS trend + festival model (Kolkata Wk 21 imputed) achieves <strong>1.37% backtest MAPE</strong> on Wk 22–26. Non-festival weekly GMV forecast centers around <strong>₹17.4M–₹17.6M</strong> (full 80% / 95% CIs live in dashboard).
+      </div>
+      <div class="action-box">
+        <strong>Production Engineering Quality:</strong> Star schema w/ <strong>87/87 automated data tests PASS</strong> · <strong>15/15 SQL parity assertions PASS</strong> · Read-only <code>POST /api/ask</code> AI Analyst scored <strong>20/20 (100%)</strong> official eval + <strong>10/10</strong> stress tests + <strong>5/5</strong> SQLite C-authorizer kernel blocks.
+      </div>
+    </div>
+
+    <div class="action-box" style="background:#f0fdf4;border-color:#86efac;">
+      <strong>90-Day Experiment Roadmap:</strong> (1) Deploy persistent geo-holdout cells (10% zip codes) across Wave 1 &amp; Wave 2 to measure ongoing iROAS continuously. (2) Run a 4-week CPC A/B test (₹4.80 vs ₹9.66) on <code>[3.8, 4.2)</code> partners tracking retention and contribution margin. (3) Gate all payment SDK changes behind automated P0 rollback monitors.
+    </div>
+
+    <div class="pfoot">
+      <span>Tomato Ads Analytics · Page 2 of 2 — Evidence, Recommendations &amp; Roadmap</span>
+      <span>Live Dashboard &amp; /api/ask · GitHub Public Repo · Reproducible Pure-Python Pipeline</span>
+    </div>
+  </section>
+</body>
+</html>

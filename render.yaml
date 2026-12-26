@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: tomato-ads-analytics
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: "8000"
+      # Optional: enable Tier-2 live LLM SQL fallback for completely unseen phrasing
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false

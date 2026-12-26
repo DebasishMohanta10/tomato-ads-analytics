@@ -35,6 +35,7 @@ from analysis.run_bonus_modules import optimize_budget  # noqa: E402
 from semantic.text_to_sql import DEFAULT_DB, ask  # noqa: E402
 
 STATIC_DIR = REPO_ROOT / "app" / "static"
+REPORT_DIR = REPO_ROOT / "report"
 OUT_DIR = REPO_ROOT / "analysis" / "outputs"
 
 
@@ -384,6 +385,10 @@ class TomatoHandler(BaseHTTPRequestHandler):
 
         if route in ("/", "/index.html"):
             return self._send_file(STATIC_DIR / "index.html")
+        if route in ("/report", "/report/"):
+            return self._send_file(REPORT_DIR / "executive_readout.html")
+        if route == "/report/pdf":
+            return self._send_file(REPORT_DIR / "Tomato_Ads_Executive_Readout.pdf")
         if route.startswith("/static/"):
             rel = route[len("/static/"):]
             if ".." in rel:

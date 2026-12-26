@@ -1,0 +1,41 @@
+# Large raw & processed datasets (exceeds GitHub 50 MB warning limit: orders.csv ~75 MB, ad_clicks.csv ~52 MB)
+# Track only lightweight specification files inside data/raw/
+data/raw/*.csv
+data/processed/
+*.zip
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Explicitly keep dataset specs & directory placeholders tracked
+!data/raw/README.md
+!data/raw/metric_spec.md
+!data/raw/questions.md
+!**/.gitkeep
+
+# Secrets & local environment variables
+.env
+.env.*
+!.env.example
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Frontend / Node build artifacts
+node_modules/
+.next/
+dist/
+build/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

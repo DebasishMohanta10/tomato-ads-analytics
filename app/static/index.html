@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tomato Ads Analytics — Incrementality, Root Cause & AI Analyst</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-dot"></div>
+      <div>
+        <h1>Tomato Ads Analytics</h1>
+        <p class="subtitle">India AI Open · Round 2 · Data Analyst (Gen AI) · Scale Track</p>
+      </div>
+    </div>
+    <div class="topbar-badges">
+      <span class="badge badge-ok">20/20 AI Eval</span>
+      <span class="badge badge-ok">87/87 Data Tests</span>
+      <span class="badge badge-neutral">Read-Only · Zero Login</span>
+    </div>
+  </header>
+
+  <nav class="tabs" id="navTabs">
+    <button class="tab active" data-tab="ads">Ads Team Console</button>
+    <button class="tab" data-tab="restaurant">Restaurant Portal</button>
+    <button class="tab" data-tab="ai">AI Analyst (/api/ask)</button>
+    <button class="tab" data-tab="questions">15 Questions (M2)</button>
+    <button class="tab" data-tab="bonus">Optimiser &amp; Forecast</button>
+    <button class="tab" data-tab="alerts">Anomaly Alerts</button>
+  </nav>
+
+  <main class="container">
+    <!-- ==================== TAB 1: ADS TEAM CONSOLE ==================== -->
+    <section class="panel active" id="tab-ads">
+      <div class="filter-bar">
+        <label>City
+          <select id="fCity">
+            <option value="ALL">All 9 Cities</option>
+            <option>Ahmedabad</option><option>Bengaluru</option><option>Chennai</option>
+            <option>Delhi</option><option>Hyderabad</option><option>Jaipur</option>
+            <option>Kolkata</option><option>Mumbai</option><option>Pune</option>
+          </select>
+        </label>
+        <label>Wave
+          <select id="fWave">
+            <option value="ALL">All Waves</option>
+            <option value="1">Wave 1 (Jun 1)</option>
+            <option value="2">Wave 2 (Jul 27)</option>
+          </select>
+        </label>
+        <label>Cuisine
+          <select id="fCuisine">
+            <option value="ALL">All Cuisines</option>
+            <option>Biryani</option><option>Chinese</option><option>Desserts</option>
+            <option>Healthy</option><option>North Indian</option><option>Pizza</option>
+            <option>South Indian</option><option>Street Food</option>
+          </select>
+        </label>
+        <label>Objective
+          <select id="fObjective">
+            <option value="ALL">All Objectives</option>
+            <option value="orders">orders</option>
+            <option value="visibility">visibility</option>
+          </select>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="fExclKol21" /> Exclude Kolkata Wk 21 Outage
+        </label>
+      </div>
+
+      <div class="kpi-grid" id="adsKpis"></div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>ROAS Reality Check (Sales Claim vs. Causal iROAS, 95% CI)</h3>
+          <p class="card-note">Clean staggered-rollout estimators sit strictly below 1.0x breakeven GMV. *Naive DiD fails parallel trends (p = 0.00033).</p>
+          <div id="chartRoas" class="chart-box"></div>
+        </div>
+        <div class="card">
+          <h3>Weekly Delivered GMV &amp; Ad Spend Trend</h3>
+          <p class="card-note">Dataset Weeks 1–26 (Mon Apr 6 – Sun Oct 4, 2026 IST). Notice Wave 1 (Wk 9), Wave 2 (Wk 17), and Kolkata bug (Wk 21).</p>
+          <div id="chartWeekly" class="chart-box"></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Conversion ≠ Incrementality Paradox (by Cuisine)</h3>
+          <p class="card-note">Pizza &amp; Street Food convert clicks best (5.75–5.97%) yet show ~0x causal lift, while Healthy, Chinese &amp; Biryani lead iROAS.</p>
+          <div id="chartParadox" class="chart-box"></div>
+        </div>
+        <div class="card">
+          <h3>Event Study Around Campaign Start Week (k = −8 .. +12)</h3>
+          <p class="card-note">Pre-period stays flat around ₹0 (Wk 21 Kolkata excluded). Jump occurs cleanly at k = 0 when Boost goes live.</p>
+          <div id="chartEvent" class="chart-box"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Week-21 Kolkata Fault Isolation (Android 7.4.0 × Payment Method)</h3>
+        <p class="card-note">Completion rate explains <strong>85.95%</strong> (−₹340,525) of Kolkata's −₹396,176 (−20.91%) drop. Rain (240.7 mm) is a red herring (+0.47 ord/mm, p = 0.0032).</p>
+        <div class="grid-2">
+          <div id="kolMatrixWrap"></div>
+          <div id="chartKolDaily" class="chart-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: RESTAURANT PORTAL ==================== -->
+    <section class="panel" id="tab-restaurant">
+      <div class="filter-bar">
+        <label style="min-width: 340px;">Select Boost Restaurant (411 active partners)
+          <select id="restSelect"></select>
+        </label>
+        <span class="badge badge-neutral" id="restMetaBadge">Loading...</span>
+      </div>
+
+      <div class="banner-honesty">
+        <strong>Transparent Partner Reporting:</strong> Unlike vanity "3x ROAS" decks, this portal displays <em>24h attributed orders</em> alongside <em>estimated causal incremental orders</em> (Empirical-Bayes segment estimate), plus any daily budget cap overages eligible for goodwill credit.
+      </div>
+
+      <div class="kpi-grid" id="restKpis"></div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Weekly Delivered Orders &amp; Ad Spend</h3>
+          <p class="card-note">Shaded weeks reflect active Boost campaign dates.</p>
+          <div id="chartRestWeekly" class="chart-box"></div>
+        </div>
+        <div class="card">
+          <h3>Benchmark &amp; Actionable Pricing Guidance</h3>
+          <div id="restGuidance"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: AI ANALYST ==================== -->
+    <section class="panel" id="tab-ai">
+      <div class="card">
+        <h3>Ask the Read-Only Tomato Ads AI Analyst (<code>POST /api/ask</code>)</h3>
+        <p class="card-note">Grounded in <code>semantic/metrics.yaml</code> with 3-layer read-only enforcement (intent blocklist + SQL validator + SQLite C-level <code>set_authorizer</code>).</p>
+        <form id="askForm" class="ask-form">
+          <input id="askInput" type="text" placeholder="Ask about GMV, CTR, sales vs incremental ROAS, Kolkata Week 21, or test a DELETE attack..." />
+          <button type="submit" class="btn-primary">Ask</button>
+        </form>
+        <div class="chip-row" id="demoChips"></div>
+      </div>
+
+      <div id="askOutput" class="card" style="display:none;">
+        <div class="ask-header">
+          <div>
+            <span class="badge" id="askStatusBadge">ok</span>
+            <span class="badge badge-neutral" id="askEngineBadge">engine</span>
+            <span class="badge badge-neutral" id="askLatencyBadge">0 ms</span>
+          </div>
+          <div class="ask-value" id="askValue">—</div>
+        </div>
+        <p id="askAnswer" class="ask-answer"></p>
+        <div id="askChart" class="chart-box"></div>
+        <details class="sql-details" open>
+          <summary>Executed Read-Only SQL</summary>
+          <pre id="askSql"></pre>
+        </details>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: 15 BUSINESS QUESTIONS ==================== -->
+    <section class="panel" id="tab-questions">
+      <div class="card">
+        <h3>Verified Answer Table — All 15 Business Questions (Milestone M2)</h3>
+        <p class="card-note">Every answer is produced directly from standalone SQL files (<code>analysis/sql/q01.sql..q15.sql</code>) verified against raw CSV parity.</p>
+        <div class="table-wrap" id="q15Table"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: BONUS OPTIMISER & FORECAST ==================== -->
+    <section class="panel" id="tab-bonus">
+      <div class="card">
+        <h3>Bonus 1 — Budget Optimiser (Empirical-Bayes + Concave Diminishing Returns)</h3>
+        <div class="filter-bar">
+          <label>Total Budget (INR): <strong id="optBudgetLabel">₹7,774,394</strong>
+            <input type="range" id="optBudget" min="3000000" max="15000000" step="250000" value="7774394" />
+          </label>
+          <label>Max Reallocation Cap: <strong id="optShiftLabel">±50%</strong>
+            <input type="range" id="optShift" min="10" max="75" step="5" value="50" />
+          </label>
+          <label>Dimension
+            <select id="optDim">
+              <option value="cuisine">Cuisine (8 segments)</option>
+              <option value="rating">Rating Tier (3 segments)</option>
+            </select>
+          </label>
+        </div>
+        <div class="kpi-grid" id="optKpis"></div>
+        <div id="chartOpt" class="chart-box"></div>
+      </div>
+
+      <div class="card">
+        <h3>Bonus 2 — 6-Week GMV Forecast with 80% &amp; 95% Prediction Intervals</h3>
+        <p class="card-note" id="fcMeta">Loading forecast...</p>
+        <div id="chartForecast" class="chart-box"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 6: ANOMALY ALERTS ==================== -->
+    <section class="panel" id="tab-alerts">
+      <div class="card">
+        <h3>Bonus 3 — Automated Daily Anomaly Alerts Engine</h3>
+        <p class="card-note">Zero-hindsight deterministic SQL detectors. Notice <strong>P0</strong> triggers on <strong>2026-08-24</strong> — 5 full days before the Android 7.4.1 hotfix!</p>
+        <div class="chip-row" id="alertFilters">
+          <button class="chip active" data-sev="ALL">All</button>
+          <button class="chip" data-sev="P0">P0 Critical</button>
+          <button class="chip" data-sev="P1">P1 High</button>
+          <button class="chip" data-sev="P2">P2 Medium</button>
+        </div>
+        <div class="kpi-grid" id="alertKpis"></div>
+        <div class="table-wrap" id="alertTable"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Tomato Ads Analytics · Built with Python 3.13 + Read-Only SQLite 3.46 + Zero-Dependency Interactive SVG · Data Coverage: 2026-04-06 to 2026-10-04 IST
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

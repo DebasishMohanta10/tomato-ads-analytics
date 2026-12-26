@@ -1,0 +1,959 @@
+{
+  "generated_at_utc": "2026-12-26T21:52:43.006932+00:00",
+  "runtime_seconds": 2.25,
+  "budget_optimiser": {
+    "cuisine_segments": [
+      {
+        "segment": "Biryani",
+        "baseline_spend_inr": 989290.47,
+        "raw_iroas": 0.752,
+        "eb_shrunk_iroas": 0.4565
+      },
+      {
+        "segment": "Chinese",
+        "baseline_spend_inr": 842667.99,
+        "raw_iroas": 0.8092,
+        "eb_shrunk_iroas": 0.4658
+      },
+      {
+        "segment": "Desserts",
+        "baseline_spend_inr": 964743.15,
+        "raw_iroas": 0.5129,
+        "eb_shrunk_iroas": 0.4338
+      },
+      {
+        "segment": "Healthy",
+        "baseline_spend_inr": 1064650.06,
+        "raw_iroas": 0.8788,
+        "eb_shrunk_iroas": 0.4663
+      },
+      {
+        "segment": "North Indian",
+        "baseline_spend_inr": 1092618.49,
+        "raw_iroas": 0.2967,
+        "eb_shrunk_iroas": 0.3794
+      },
+      {
+        "segment": "Pizza",
+        "baseline_spend_inr": 1032756.37,
+        "raw_iroas": -0.0139,
+        "eb_shrunk_iroas": 0.3549
+      },
+      {
+        "segment": "South Indian",
+        "baseline_spend_inr": 719081.3,
+        "raw_iroas": 0.2317,
+        "eb_shrunk_iroas": 0.3701
+      },
+      {
+        "segment": "Street Food",
+        "baseline_spend_inr": 1068586.19,
+        "raw_iroas": -0.0482,
+        "eb_shrunk_iroas": 0.207
+      }
+    ],
+    "rating_segments": [
+      {
+        "segment": "[3.0, 3.8)",
+        "baseline_spend_inr": 480621.6,
+        "raw_iroas": 0.2728,
+        "eb_shrunk_iroas": 0.3887
+      },
+      {
+        "segment": "[3.8, 4.2)",
+        "baseline_spend_inr": 2851705.12,
+        "raw_iroas": 0.6209,
+        "eb_shrunk_iroas": 0.4946
+      },
+      {
+        "segment": "[4.2, 5.0]",
+        "baseline_spend_inr": 4442067.3,
+        "raw_iroas": 0.2568,
+        "eb_shrunk_iroas": 0.3353
+      }
+    ],
+    "default_cuisine_50pct": {
+      "total_budget_inr": 7774394.02,
+      "max_shift_pct": 50.0,
+      "baseline_inc_gmv_inr": 3027471.77,
+      "optimized_inc_gmv_inr": 3089056.48,
+      "incremental_gain_inr": 61584.71,
+      "incremental_gain_pct": 2.03,
+      "baseline_portfolio_iroas": 0.3894,
+      "optimized_portfolio_iroas": 0.3973,
+      "sum_optimized_spend_check": 7774394.0,
+      "allocations": [
+        {
+          "segment": "Healthy",
+          "baseline_spend_inr": 1064650.06,
+          "optimized_spend_inr": 1410936.83,
+          "delta_spend_inr": 346286.77,
+          "delta_pct": 32.5,
+          "raw_iroas": 0.8788,
+          "eb_shrunk_iroas": 0.4663,
+          "projected_base_inc_gmv_inr": 496446.32,
+          "projected_opt_inc_gmv_inr": 571508.43
+        },
+        {
+          "segment": "Chinese",
+          "baseline_spend_inr": 842667.99,
+          "optimized_spend_inr": 1114359.5,
+          "delta_spend_inr": 271691.51,
+          "delta_pct": 32.2,
+          "raw_iroas": 0.8092,
+          "eb_shrunk_iroas": 0.4658,
+          "projected_base_inc_gmv_inr": 392514.75,
+          "projected_opt_inc_gmv_inr": 451378.01
+        },
+        {
+          "segment": "Biryani",
+          "baseline_spend_inr": 989290.47,
+          "optimized_spend_inr": 1256536.89,
+          "delta_spend_inr": 267246.42,
+          "delta_pct": 27.0,
+          "raw_iroas": 0.752,
+          "eb_shrunk_iroas": 0.4565,
+          "projected_base_inc_gmv_inr": 451611.1,
+          "projected_opt_inc_gmv_inr": 508967.81
+        },
+        {
+          "segment": "Desserts",
+          "baseline_spend_inr": 964743.15,
+          "optimized_spend_inr": 1106523.53,
+          "delta_spend_inr": 141780.38,
+          "delta_pct": 14.7,
+          "raw_iroas": 0.5129,
+          "eb_shrunk_iroas": 0.4338,
+          "projected_base_inc_gmv_inr": 418505.58,
+          "projected_opt_inc_gmv_inr": 448204.0
+        },
+        {
+          "segment": "North Indian",
+          "baseline_spend_inr": 1092618.49,
+          "optimized_spend_inr": 958590.35,
+          "delta_spend_inr": -134028.14,
+          "delta_pct": -12.3,
+          "raw_iroas": 0.2967,
+          "eb_shrunk_iroas": 0.3794,
+          "projected_base_inc_gmv_inr": 414539.46,
+          "projected_opt_inc_gmv_inr": 388282.78
+        },
+        {
+          "segment": "South Indian",
+          "baseline_spend_inr": 719081.3,
+          "optimized_spend_inr": 600324.43,
+          "delta_spend_inr": -118756.87,
+          "delta_pct": -16.5,
+          "raw_iroas": 0.2317,
+          "eb_shrunk_iroas": 0.3701,
+          "projected_base_inc_gmv_inr": 266131.99,
+          "projected_opt_inc_gmv_inr": 243165.02
+        },
+        {
+          "segment": "Pizza",
+          "baseline_spend_inr": 1032756.37,
+          "optimized_spend_inr": 792829.38,
+          "delta_spend_inr": -239926.99,
+          "delta_pct": -23.2,
+          "raw_iroas": -0.0139,
+          "eb_shrunk_iroas": 0.3549,
+          "projected_base_inc_gmv_inr": 366525.24,
+          "projected_opt_inc_gmv_inr": 321140.3
+        },
+        {
+          "segment": "Street Food",
+          "baseline_spend_inr": 1068586.19,
+          "optimized_spend_inr": 534293.09,
+          "delta_spend_inr": -534293.09,
+          "delta_pct": -50.0,
+          "raw_iroas": -0.0482,
+          "eb_shrunk_iroas": 0.207,
+          "projected_base_inc_gmv_inr": 221197.34,
+          "projected_opt_inc_gmv_inr": 156410.14
+        }
+      ]
+    },
+    "cuisine_25pct": {
+      "total_budget_inr": 7774394.02,
+      "max_shift_pct": 25.0,
+      "baseline_inc_gmv_inr": 3027471.77,
+      "optimized_inc_gmv_inr": 3069519.55,
+      "incremental_gain_inr": 42047.78,
+      "incremental_gain_pct": 1.39,
+      "baseline_portfolio_iroas": 0.3894,
+      "optimized_portfolio_iroas": 0.3948,
+      "sum_optimized_spend_check": 7774394.03,
+      "allocations": [
+        {
+          "segment": "Healthy",
+          "baseline_spend_inr": 1064650.06,
+          "optimized_spend_inr": 1330812.58,
+          "delta_spend_inr": 266162.52,
+          "delta_pct": 25.0,
+          "raw_iroas": 0.8788,
+          "eb_shrunk_iroas": 0.4663,
+          "projected_base_inc_gmv_inr": 496446.32,
+          "projected_opt_inc_gmv_inr": 555043.86
+        },
+        {
+          "segment": "Chinese",
+          "baseline_spend_inr": 842667.99,
+          "optimized_spend_inr": 1053334.99,
+          "delta_spend_inr": 210667.0,
+          "delta_pct": 25.0,
+          "raw_iroas": 0.8092,
+          "eb_shrunk_iroas": 0.4658,
+          "projected_base_inc_gmv_inr": 392514.75,
+          "projected_opt_inc_gmv_inr": 438844.83
+        },
+        {
+          "segment": "Biryani",
+          "baseline_spend_inr": 989290.47,
+          "optimized_spend_inr": 1222020.14,
+          "delta_spend_inr": 232729.67,
+          "delta_pct": 23.5,
+          "raw_iroas": 0.752,
+          "eb_shrunk_iroas": 0.4565,
+          "projected_base_inc_gmv_inr": 451611.1,
+          "projected_opt_inc_gmv_inr": 501928.52
+        },
+        {
+          "segment": "Desserts",
+          "baseline_spend_inr": 964743.15,
+          "optimized_spend_inr": 1076127.61,
+          "delta_spend_inr": 111384.46,
+          "delta_pct": 11.5,
+          "raw_iroas": 0.5129,
+          "eb_shrunk_iroas": 0.4338,
+          "projected_base_inc_gmv_inr": 418505.58,
+          "projected_opt_inc_gmv_inr": 442005.11
+        },
+        {
+          "segment": "North Indian",
+          "baseline_spend_inr": 1092618.49,
+          "optimized_spend_inr": 932258.12,
+          "delta_spend_inr": -160360.37,
+          "delta_pct": -14.7,
+          "raw_iroas": 0.2967,
+          "eb_shrunk_iroas": 0.3794,
+          "projected_base_inc_gmv_inr": 414539.46,
+          "projected_opt_inc_gmv_inr": 382912.63
+        },
+        {
+          "segment": "South Indian",
+          "baseline_spend_inr": 719081.3,
+          "optimized_spend_inr": 583833.67,
+          "delta_spend_inr": -135247.63,
+          "delta_pct": -18.8,
+          "raw_iroas": 0.2317,
+          "eb_shrunk_iroas": 0.3701,
+          "projected_base_inc_gmv_inr": 266131.99,
+          "projected_opt_inc_gmv_inr": 239801.92
+        },
+        {
+          "segment": "Pizza",
+          "baseline_spend_inr": 1032756.37,
+          "optimized_spend_inr": 774567.28,
+          "delta_spend_inr": -258189.09,
+          "delta_pct": -25.0,
+          "raw_iroas": -0.0139,
+          "eb_shrunk_iroas": 0.3549,
+          "projected_base_inc_gmv_inr": 366525.24,
+          "projected_opt_inc_gmv_inr": 317420.17
+        },
+        {
+          "segment": "Street Food",
+          "baseline_spend_inr": 1068586.19,
+          "optimized_spend_inr": 801439.64,
+          "delta_spend_inr": -267146.55,
+          "delta_pct": -25.0,
+          "raw_iroas": -0.0482,
+          "eb_shrunk_iroas": 0.207,
+          "projected_base_inc_gmv_inr": 221197.34,
+          "projected_opt_inc_gmv_inr": 191562.52
+        }
+      ]
+    },
+    "rating_50pct": {
+      "total_budget_inr": 7774394.02,
+      "max_shift_pct": 50.0,
+      "baseline_inc_gmv_inr": 3086696.13,
+      "optimized_inc_gmv_inr": 3141752.33,
+      "incremental_gain_inr": 55056.2,
+      "incremental_gain_pct": 1.78,
+      "baseline_portfolio_iroas": 0.397,
+      "optimized_portfolio_iroas": 0.4041,
+      "sum_optimized_spend_check": 7774394.01,
+      "allocations": [
+        {
+          "segment": "[3.8, 4.2)",
+          "baseline_spend_inr": 2851705.12,
+          "optimized_spend_inr": 4271712.76,
+          "delta_spend_inr": 1420007.64,
+          "delta_pct": 49.8,
+          "raw_iroas": 0.6209,
+          "eb_shrunk_iroas": 0.4946,
+          "projected_base_inc_gmv_inr": 1410453.35,
+          "projected_opt_inc_gmv_inr": 1726264.9
+        },
+        {
+          "segment": "[3.0, 3.8)",
+          "baseline_spend_inr": 480621.6,
+          "optimized_spend_inr": 444653.35,
+          "delta_spend_inr": -35968.25,
+          "delta_pct": -7.5,
+          "raw_iroas": 0.2728,
+          "eb_shrunk_iroas": 0.3887,
+          "projected_base_inc_gmv_inr": 186817.62,
+          "projected_opt_inc_gmv_inr": 179691.27
+        },
+        {
+          "segment": "[4.2, 5.0]",
+          "baseline_spend_inr": 4442067.3,
+          "optimized_spend_inr": 3058027.9,
+          "delta_spend_inr": -1384039.4,
+          "delta_pct": -31.2,
+          "raw_iroas": 0.2568,
+          "eb_shrunk_iroas": 0.3353,
+          "projected_base_inc_gmv_inr": 1489425.17,
+          "projected_opt_inc_gmv_inr": 1235796.16
+        }
+      ]
+    }
+  },
+  "forecast": {
+    "model": "OLS (linear trend + festival city-days) with Kolkata Wk 21 midpoint imputation",
+    "backtest_window": "Dataset Weeks 22-26 (trained on Wk 1-21)",
+    "backtest_mape_pct": 1.37,
+    "backtest_rmse_inr": 309664.08,
+    "trend_slope_gmv_per_wk_inr": 33461.41,
+    "festival_effect_per_city_day_inr": 117509.45,
+    "history": [
+      {
+        "dataset_week": 1,
+        "week_start_date": "2026-04-06",
+        "week_end_date": "2026-04-12",
+        "gmv_raw_inr": 16372626.0,
+        "gmv_clean_inr": 16372626.0,
+        "spend_inr": 0.0,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 2,
+        "week_start_date": "2026-04-13",
+        "week_end_date": "2026-04-19",
+        "gmv_raw_inr": 16527002.0,
+        "gmv_clean_inr": 16527002.0,
+        "spend_inr": 0.0,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 3,
+        "week_start_date": "2026-04-20",
+        "week_end_date": "2026-04-26",
+        "gmv_raw_inr": 16520060.0,
+        "gmv_clean_inr": 16520060.0,
+        "spend_inr": 0.0,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 4,
+        "week_start_date": "2026-04-27",
+        "week_end_date": "2026-05-03",
+        "gmv_raw_inr": 16299917.0,
+        "gmv_clean_inr": 16299917.0,
+        "spend_inr": 0.0,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 5,
+        "week_start_date": "2026-05-04",
+        "week_end_date": "2026-05-10",
+        "gmv_raw_inr": 16613237.0,
+        "gmv_clean_inr": 16613237.0,
+        "spend_inr": 0.0,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 6,
+        "week_start_date": "2026-05-11",
+        "week_end_date": "2026-05-17",
+        "gmv_raw_inr": 16600390.0,
+        "gmv_clean_inr": 16600390.0,
+        "spend_inr": 0.0,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 7,
+        "week_start_date": "2026-05-18",
+        "week_end_date": "2026-05-24",
+        "gmv_raw_inr": 16482236.0,
+        "gmv_clean_inr": 16482236.0,
+        "spend_inr": 0.0,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 8,
+        "week_start_date": "2026-05-25",
+        "week_end_date": "2026-05-31",
+        "gmv_raw_inr": 16526468.0,
+        "gmv_clean_inr": 16526468.0,
+        "spend_inr": 51.53,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 9,
+        "week_start_date": "2026-06-01",
+        "week_end_date": "2026-06-07",
+        "gmv_raw_inr": 16837232.0,
+        "gmv_clean_inr": 16837232.0,
+        "spend_inr": 51441.0,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 10,
+        "week_start_date": "2026-06-08",
+        "week_end_date": "2026-06-14",
+        "gmv_raw_inr": 16719852.0,
+        "gmv_clean_inr": 16719852.0,
+        "spend_inr": 141155.67,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 11,
+        "week_start_date": "2026-06-15",
+        "week_end_date": "2026-06-21",
+        "gmv_raw_inr": 16816799.0,
+        "gmv_clean_inr": 16816799.0,
+        "spend_inr": 257760.25,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 12,
+        "week_start_date": "2026-06-22",
+        "week_end_date": "2026-06-28",
+        "gmv_raw_inr": 17110107.0,
+        "gmv_clean_inr": 17110107.0,
+        "spend_inr": 303840.97,
+        "festival_city_days": 2,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 13,
+        "week_start_date": "2026-06-29",
+        "week_end_date": "2026-07-05",
+        "gmv_raw_inr": 17064328.0,
+        "gmv_clean_inr": 17064328.0,
+        "spend_inr": 299575.4,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 14,
+        "week_start_date": "2026-07-06",
+        "week_end_date": "2026-07-12",
+        "gmv_raw_inr": 16923233.0,
+        "gmv_clean_inr": 16923233.0,
+        "spend_inr": 294717.61,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 15,
+        "week_start_date": "2026-07-13",
+        "week_end_date": "2026-07-19",
+        "gmv_raw_inr": 16896344.0,
+        "gmv_clean_inr": 16896344.0,
+        "spend_inr": 284208.32,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 16,
+        "week_start_date": "2026-07-20",
+        "week_end_date": "2026-07-26",
+        "gmv_raw_inr": 16914435.0,
+        "gmv_clean_inr": 16914435.0,
+        "spend_inr": 273540.05,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 17,
+        "week_start_date": "2026-07-27",
+        "week_end_date": "2026-08-02",
+        "gmv_raw_inr": 16951301.0,
+        "gmv_clean_inr": 16951301.0,
+        "spend_inr": 357982.72,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 18,
+        "week_start_date": "2026-08-03",
+        "week_end_date": "2026-08-09",
+        "gmv_raw_inr": 17141447.0,
+        "gmv_clean_inr": 17141447.0,
+        "spend_inr": 487468.48,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 19,
+        "week_start_date": "2026-08-10",
+        "week_end_date": "2026-08-16",
+        "gmv_raw_inr": 18158469.0,
+        "gmv_clean_inr": 18158469.0,
+        "spend_inr": 610798.54,
+        "festival_city_days": 9,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 20,
+        "week_start_date": "2026-08-17",
+        "week_end_date": "2026-08-23",
+        "gmv_raw_inr": 17249386.0,
+        "gmv_clean_inr": 17249386.0,
+        "spend_inr": 657359.66,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 21,
+        "week_start_date": "2026-08-24",
+        "week_end_date": "2026-08-30",
+        "gmv_raw_inr": 17364122.0,
+        "gmv_clean_inr": 17732117.5,
+        "spend_inr": 655366.16,
+        "festival_city_days": 5,
+        "imputed_kolkata_wk21": true
+      },
+      {
+        "dataset_week": 22,
+        "week_start_date": "2026-08-31",
+        "week_end_date": "2026-09-06",
+        "gmv_raw_inr": 17245696.0,
+        "gmv_clean_inr": 17245696.0,
+        "spend_inr": 638266.83,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 23,
+        "week_start_date": "2026-09-07",
+        "week_end_date": "2026-09-13",
+        "gmv_raw_inr": 17378403.0,
+        "gmv_clean_inr": 17378403.0,
+        "spend_inr": 631950.55,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 24,
+        "week_start_date": "2026-09-14",
+        "week_end_date": "2026-09-20",
+        "gmv_raw_inr": 17456961.0,
+        "gmv_clean_inr": 17456961.0,
+        "spend_inr": 618639.54,
+        "festival_city_days": 4,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 25,
+        "week_start_date": "2026-09-21",
+        "week_end_date": "2026-09-27",
+        "gmv_raw_inr": 17210027.0,
+        "gmv_clean_inr": 17210027.0,
+        "spend_inr": 606984.66,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      },
+      {
+        "dataset_week": 26,
+        "week_start_date": "2026-09-28",
+        "week_end_date": "2026-10-04",
+        "gmv_raw_inr": 16848415.0,
+        "gmv_clean_inr": 16848415.0,
+        "spend_inr": 603286.08,
+        "festival_city_days": 0,
+        "imputed_kolkata_wk21": false
+      }
+    ],
+    "backtest": [
+      {
+        "dataset_week": 22,
+        "actual_inr": 17245696.0,
+        "point": 17255954.5,
+        "lo80": 17106773.08,
+        "hi80": 17405135.92,
+        "lo95": 17027805.64,
+        "hi95": 17484103.36
+      },
+      {
+        "dataset_week": 23,
+        "actual_inr": 17378403.0,
+        "point": 17298039.87,
+        "lo80": 17146519.18,
+        "hi80": 17449560.57,
+        "lo95": 17066313.46,
+        "hi95": 17529766.28
+      },
+      {
+        "dataset_week": 24,
+        "actual_inr": 17456961.0,
+        "point": 17791041.25,
+        "lo80": 17642050.0,
+        "hi80": 17940032.51,
+        "lo95": 17563183.22,
+        "hi95": 18018899.29
+      },
+      {
+        "dataset_week": 25,
+        "actual_inr": 17210027.0,
+        "point": 17382210.63,
+        "lo80": 17225575.2,
+        "hi80": 17538846.05,
+        "lo95": 17142662.06,
+        "hi95": 17621759.19
+      },
+      {
+        "dataset_week": 26,
+        "actual_inr": 16848415.0,
+        "point": 17424296.0,
+        "lo80": 17264899.12,
+        "hi80": 17583692.89,
+        "lo95": 17180524.24,
+        "hi95": 17668067.77
+      }
+    ],
+    "forecast_wk27_32": [
+      {
+        "dataset_week": 27,
+        "week_start_date": "2026-10-05",
+        "week_end_date": "2026-10-11",
+        "gmv": {
+          "point": 17307355.94,
+          "lo80": 17094470.24,
+          "hi80": 17520241.63,
+          "lo95": 16981781.68,
+          "hi95": 17632930.19
+        },
+        "spend": {
+          "point": 605280.16,
+          "lo80": 574791.73,
+          "hi80": 635768.59,
+          "lo95": 558653.03,
+          "hi95": 651907.29
+        }
+      },
+      {
+        "dataset_week": 28,
+        "week_start_date": "2026-10-12",
+        "week_end_date": "2026-10-18",
+        "gmv": {
+          "point": 17340817.35,
+          "lo80": 17125940.92,
+          "hi80": 17555693.78,
+          "lo95": 17012198.59,
+          "hi95": 17669436.1
+        },
+        "spend": {
+          "point": 600268.75,
+          "lo80": 567599.89,
+          "hi80": 632937.62,
+          "lo95": 550307.0,
+          "hi95": 650230.5
+        }
+      },
+      {
+        "dataset_week": 29,
+        "week_start_date": "2026-10-19",
+        "week_end_date": "2026-10-25",
+        "gmv": {
+          "point": 17374278.76,
+          "lo80": 17157297.92,
+          "hi80": 17591259.59,
+          "lo95": 17042441.65,
+          "hi95": 17706115.86
+        },
+        "spend": {
+          "point": 595257.34,
+          "lo80": 560150.26,
+          "hi80": 630364.43,
+          "lo95": 541566.74,
+          "hi95": 648947.95
+        }
+      },
+      {
+        "dataset_week": 30,
+        "week_start_date": "2026-10-26",
+        "week_end_date": "2026-11-01",
+        "gmv": {
+          "point": 17407740.17,
+          "lo80": 17188544.53,
+          "hi80": 17626935.8,
+          "lo95": 17072515.88,
+          "hi95": 17742964.45
+        },
+        "spend": {
+          "point": 590245.93,
+          "lo80": 552492.77,
+          "hi80": 627999.1,
+          "lo95": 532508.57,
+          "hi95": 647983.3
+        }
+      },
+      {
+        "dataset_week": 31,
+        "week_start_date": "2026-11-02",
+        "week_end_date": "2026-11-08",
+        "gmv": {
+          "point": 17441201.58,
+          "lo80": 17219684.05,
+          "hi80": 17662719.1,
+          "lo95": 17102426.33,
+          "hi95": 17779976.82
+        },
+        "spend": {
+          "point": 585234.53,
+          "lo80": 544668.06,
+          "hi80": 625800.99,
+          "lo95": 523194.68,
+          "hi95": 647274.37
+        }
+      },
+      {
+        "dataset_week": 32,
+        "week_start_date": "2026-11-09",
+        "week_end_date": "2026-11-15",
+        "gmv": {
+          "point": 17474662.99,
+          "lo80": 17250719.81,
+          "hi80": 17698606.16,
+          "lo95": 17132178.11,
+          "hi95": 17817147.87
+        },
+        "spend": {
+          "point": 580223.12,
+          "lo80": 536708.56,
+          "hi80": 623737.67,
+          "lo95": 513674.64,
+          "hi95": 646771.6
+        }
+      }
+    ]
+  },
+  "anomaly_alerts": {
+    "summary": {
+      "total_alerts_listed": 21,
+      "p0_count": 6,
+      "p1_count": 14,
+      "p2_count": 1,
+      "first_p0_date": "2026-08-24",
+      "total_overspend_days_gt105": 1084,
+      "total_overspend_excess_gt105_inr": 66763.2
+    },
+    "alerts": [
+      {
+        "severity": "P0",
+        "rule": "payment_failure_spike",
+        "date": "2026-08-24",
+        "scope": "Kolkata \u00b7 android 7.4.0 \u00b7 UPI",
+        "metric": "59.68% (37/62 failed)",
+        "impact_inr": 23154.0,
+        "summary": "Severe payment failure spike (>15%, n>=50) on android 7.4.0 (UPI) in Kolkata."
+      },
+      {
+        "severity": "P0",
+        "rule": "payment_failure_spike",
+        "date": "2026-08-25",
+        "scope": "Kolkata \u00b7 android 7.4.0 \u00b7 UPI",
+        "metric": "68.42% (91/133 failed)",
+        "impact_inr": 53817.0,
+        "summary": "Severe payment failure spike (>15%, n>=50) on android 7.4.0 (UPI) in Kolkata."
+      },
+      {
+        "severity": "P0",
+        "rule": "payment_failure_spike",
+        "date": "2026-08-26",
+        "scope": "Kolkata \u00b7 android 7.4.0 \u00b7 UPI",
+        "metric": "58.75% (94/160 failed)",
+        "impact_inr": 54850.0,
+        "summary": "Severe payment failure spike (>15%, n>=50) on android 7.4.0 (UPI) in Kolkata."
+      },
+      {
+        "severity": "P0",
+        "rule": "payment_failure_spike",
+        "date": "2026-08-27",
+        "scope": "Kolkata \u00b7 android 7.4.0 \u00b7 UPI",
+        "metric": "65.95% (122/185 failed)",
+        "impact_inr": 73908.0,
+        "summary": "Severe payment failure spike (>15%, n>=50) on android 7.4.0 (UPI) in Kolkata."
+      },
+      {
+        "severity": "P0",
+        "rule": "payment_failure_spike",
+        "date": "2026-08-28",
+        "scope": "Kolkata \u00b7 android 7.4.0 \u00b7 UPI",
+        "metric": "65.75% (119/181 failed)",
+        "impact_inr": 70345.0,
+        "summary": "Severe payment failure spike (>15%, n>=50) on android 7.4.0 (UPI) in Kolkata."
+      },
+      {
+        "severity": "P0",
+        "rule": "payment_failure_spike",
+        "date": "2026-08-29",
+        "scope": "Kolkata \u00b7 android 7.4.0 \u00b7 UPI",
+        "metric": "65.30% (143/219 failed)",
+        "impact_inr": 80759.0,
+        "summary": "Severe payment failure spike (>15%, n>=50) on android 7.4.0 (UPI) in Kolkata."
+      },
+      {
+        "severity": "P1",
+        "rule": "daily_budget_overspend",
+        "date": "2026-06-12",
+        "scope": "CMP0132 (RCHE013, Chennai)",
+        "metric": "\u20b9543.00 / \u20b9300 (1.81x)",
+        "impact_inr": 243.0,
+        "summary": "Campaign exceeded daily budget cap by +\u20b9243.00 (81%)."
+      },
+      {
+        "severity": "P1",
+        "rule": "daily_budget_overspend",
+        "date": "2026-08-20",
+        "scope": "CMP0244 (RDEL057, Delhi)",
+        "metric": "\u20b9542.22 / \u20b9300 (1.81x)",
+        "impact_inr": 242.22,
+        "summary": "Campaign exceeded daily budget cap by +\u20b9242.22 (81%)."
+      },
+      {
+        "severity": "P1",
+        "rule": "daily_budget_overspend",
+        "date": "2026-08-10",
+        "scope": "CMP0208 (RMUM084, Mumbai)",
+        "metric": "\u20b9530.87 / \u20b9300 (1.77x)",
+        "impact_inr": 230.87,
+        "summary": "Campaign exceeded daily budget cap by +\u20b9230.87 (77%)."
+      },
+      {
+        "severity": "P1",
+        "rule": "daily_budget_overspend",
+        "date": "2026-07-28",
+        "scope": "CMP0246 (RDEL062, Delhi)",
+        "metric": "\u20b9518.18 / \u20b9300 (1.73x)",
+        "impact_inr": 218.18,
+        "summary": "Campaign exceeded daily budget cap by +\u20b9218.18 (73%)."
+      },
+      {
+        "severity": "P1",
+        "rule": "daily_budget_overspend",
+        "date": "2026-08-14",
+        "scope": "CMP0098 (RPUN035, Pune)",
+        "metric": "\u20b9517.05 / \u20b9300 (1.72x)",
+        "impact_inr": 217.05,
+        "summary": "Campaign exceeded daily budget cap by +\u20b9217.05 (72%)."
+      },
+      {
+        "severity": "P1",
+        "rule": "daily_budget_overspend",
+        "date": "2026-07-03",
+        "scope": "CMP0125 (RPUN106, Pune)",
+        "metric": "\u20b9510.91 / \u20b9300 (1.7x)",
+        "impact_inr": 210.91,
+        "summary": "Campaign exceeded daily budget cap by +\u20b9210.91 (70%)."
+      },
+      {
+        "severity": "P1",
+        "rule": "daily_budget_overspend",
+        "date": "2026-09-01",
+        "scope": "CMP0208 (RMUM084, Mumbai)",
+        "metric": "\u20b9506.41 / \u20b9300 (1.69x)",
+        "impact_inr": 206.41,
+        "summary": "Campaign exceeded daily budget cap by +\u20b9206.41 (69%)."
+      },
+      {
+        "severity": "P1",
+        "rule": "daily_budget_overspend",
+        "date": "2026-08-19",
+        "scope": "CMP0401 (RJAI091, Jaipur)",
+        "metric": "\u20b9506.07 / \u20b9300 (1.69x)",
+        "impact_inr": 206.07,
+        "summary": "Campaign exceeded daily budget cap by +\u20b9206.07 (69%)."
+      },
+      {
+        "severity": "P1",
+        "rule": "daily_budget_overspend",
+        "date": "2026-08-02",
+        "scope": "CMP0335 (RAHM058, Ahmedabad)",
+        "metric": "\u20b9501.76 / \u20b9300 (1.67x)",
+        "impact_inr": 201.76,
+        "summary": "Campaign exceeded daily budget cap by +\u20b9201.76 (67%)."
+      },
+      {
+        "severity": "P1",
+        "rule": "daily_budget_overspend",
+        "date": "2026-09-21",
+        "scope": "CMP0140 (RCHE036, Chennai)",
+        "metric": "\u20b9501.47 / \u20b9300 (1.67x)",
+        "impact_inr": 201.47,
+        "summary": "Campaign exceeded daily budget cap by +\u20b9201.47 (67%)."
+      },
+      {
+        "severity": "P1",
+        "rule": "city_gmv_drop",
+        "date": "2026-08-25",
+        "scope": "Kolkata",
+        "metric": "\u20b9170,429 vs \u20b9234,219 (-27.2%)",
+        "impact_inr": 63789.75,
+        "summary": "Daily city GMV dropped >25% below 4-week same-weekday baseline."
+      },
+      {
+        "severity": "P1",
+        "rule": "city_gmv_drop",
+        "date": "2026-08-26",
+        "scope": "Kolkata",
+        "metric": "\u20b9169,875 vs \u20b9228,213 (-25.6%)",
+        "impact_inr": 58338.0,
+        "summary": "Daily city GMV dropped >25% below 4-week same-weekday baseline."
+      },
+      {
+        "severity": "P1",
+        "rule": "city_gmv_drop",
+        "date": "2026-08-29",
+        "scope": "Kolkata",
+        "metric": "\u20b9235,049 vs \u20b9350,068 (-32.9%)",
+        "impact_inr": 115018.75,
+        "summary": "Daily city GMV dropped >25% below 4-week same-weekday baseline."
+      },
+      {
+        "severity": "P1",
+        "rule": "pre_start_billing",
+        "date": "2026-05-29",
+        "scope": "All Campaigns (Pre-Launch)",
+        "metric": "368 clicks before start_date",
+        "impact_inr": 3560.54,
+        "summary": "Billed clicks recorded 1\u20133 days before scheduled campaign start_date (earliest 2026-05-29)."
+      },
+      {
+        "severity": "P2",
+        "rule": "offhours_click_anomaly",
+        "date": "2026-06-01",
+        "scope": "All Campaigns (00:00\u201307:59 IST)",
+        "metric": "17,518 clicks (99.94% 72h conv)",
+        "impact_inr": 168103.96,
+        "summary": "Clicks logged during hours with 0 orders show ~22x higher conversion than daytime (4.56%)."
+      }
+    ]
+  }
+}

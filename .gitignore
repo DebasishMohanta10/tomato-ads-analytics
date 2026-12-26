@@ -5,6 +5,11 @@ data/processed/
 *.zip
 *.duckdb
 *.duckdb.wal
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
 *.parquet
 
 # Explicitly keep dataset specs & directory placeholders tracked

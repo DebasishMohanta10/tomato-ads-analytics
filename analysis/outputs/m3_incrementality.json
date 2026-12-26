@@ -1,0 +1,1017 @@
+{
+  "generated_at_utc": "2026-12-26T21:33:14.726347+00:00",
+  "runtime_seconds": 1.61,
+  "sales_benchmark_24h": {
+    "roas": 3.1243,
+    "attributed_gmv_inr": 24289200.0,
+    "total_spend_inr": 7774394.02
+  },
+  "pre_launch_balance": {
+    "W1_AD": {
+      "n_restaurants": 173,
+      "avg_rating": 4.182,
+      "avg_item_price": 321.85,
+      "pre_ord_per_rest_wk": 29.53,
+      "pre_gmv_per_rest_wk": 16593.02,
+      "pre_aov": 561.83
+    },
+    "W1_NA": {
+      "n_restaurants": 307,
+      "avg_rating": 3.862,
+      "avg_item_price": 328.49,
+      "pre_ord_per_rest_wk": 25.13,
+      "pre_gmv_per_rest_wk": 14663.83,
+      "pre_aov": 583.47
+    },
+    "W2_AD": {
+      "n_restaurants": 238,
+      "avg_rating": 4.208,
+      "avg_item_price": 331.79,
+      "pre_ord_per_rest_wk": 30.74,
+      "pre_gmv_per_rest_wk": 18173.26,
+      "pre_aov": 591.1
+    },
+    "W2_NA": {
+      "n_restaurants": 362,
+      "avg_rating": 3.866,
+      "avg_item_price": 317.07,
+      "pre_ord_per_rest_wk": 23.74,
+      "pre_gmv_per_rest_wk": 13246.18,
+      "pre_aov": 557.97
+    }
+  },
+  "pre_trends": {
+    "W1_AD_wk1_8": {
+      "start": 29.075,
+      "end": 29.37,
+      "slope": 0.0882,
+      "se": 0.0567,
+      "t_stat": 1.554,
+      "p_value": 0.12023
+    },
+    "W1_NA_wk1_8": {
+      "start": 25.029,
+      "end": 24.99,
+      "slope": 0.0123,
+      "se": 0.0371,
+      "t_stat": 0.332,
+      "p_value": 0.73956
+    },
+    "W2_AD_wk1_8": {
+      "start": 30.58,
+      "end": 30.832,
+      "slope": 0.0604,
+      "se": 0.0567,
+      "t_stat": 1.066,
+      "p_value": 0.28634
+    },
+    "W2_NA_wk1_8": {
+      "start": 23.845,
+      "end": 23.989,
+      "slope": 0.0056,
+      "se": 0.0263,
+      "t_stat": 0.214,
+      "p_value": 0.83086
+    },
+    "W2_AD_wk1_16": {
+      "start": 30.58,
+      "end": 31.567,
+      "slope": 0.1128,
+      "se": 0.0206,
+      "t_stat": 5.487,
+      "p_value": 0.0
+    },
+    "W2_NA_wk1_16": {
+      "start": 23.845,
+      "end": 23.967,
+      "slope": 0.0019,
+      "se": 0.0174,
+      "t_stat": 0.107,
+      "p_value": 0.91451
+    }
+  },
+  "parallel_trend_tests": {
+    "W1_AD_minus_W2_AD_wk1_8": {
+      "slope": 0.0277,
+      "se": 0.0623,
+      "t_stat": 0.445,
+      "p_value": 0.65627,
+      "passes_5pct": true
+    },
+    "W1_ALL_minus_W2_ALL_wk1_8": {
+      "slope": 0.0123,
+      "se": 0.0376,
+      "t_stat": 0.327,
+      "p_value": 0.74339,
+      "passes_5pct": true
+    },
+    "W1_NA_minus_W2_NA_wk1_8": {
+      "slope": 0.0067,
+      "se": 0.0487,
+      "t_stat": 0.138,
+      "p_value": 0.8904,
+      "passes_5pct": true
+    },
+    "W1_AD_minus_W1_NA_wk1_8": {
+      "slope": 0.0758,
+      "se": 0.0541,
+      "t_stat": 1.4,
+      "p_value": 0.16142,
+      "passes_5pct": true
+    },
+    "W2_AD_minus_W2_NA_wk1_16": {
+      "slope": 0.1109,
+      "se": 0.0309,
+      "t_stat": 3.593,
+      "p_value": 0.00033,
+      "passes_5pct": false
+    }
+  },
+  "did_estimators": {
+    "w1_ad_vs_w2_ad_wk9_16": {
+      "label": "W1 Adopters vs Not-Yet-Treated W2 Adopters (Wk 9-16)",
+      "validity": "CLEAN",
+      "n_treat": 173,
+      "n_ctrl": 238,
+      "pre_weeks": [
+        1,
+        8
+      ],
+      "post_weeks": [
+        9,
+        16
+      ],
+      "att_ord_wk": 1.31,
+      "att_ord_ci95": [
+        0.668,
+        1.952
+      ],
+      "att_gmv_wk": 553.35,
+      "att_gmv_se": 213.28,
+      "att_gmv_ci95": [
+        135.32,
+        971.39
+      ],
+      "total_inc_gmv": 765842.49,
+      "spend_inr": 1905952.83,
+      "p_value_gmv": 0.009474,
+      "iroas": 0.4018,
+      "iroas_se": 0.1549,
+      "iroas_ci95": [
+        0.0983,
+        0.7054
+      ],
+      "bootstrap_1000": {
+        "n_boot": 1000,
+        "seed": 42,
+        "median_iroas": 0.4145,
+        "ci95": [
+          0.1111,
+          0.7376
+        ]
+      }
+    },
+    "w1_ad_vs_w2_ad_steady_wk11_16": {
+      "label": "W1 Adopters vs Not-Yet-Treated W2 Adopters (Steady Wk 11-16)",
+      "validity": "CLEAN",
+      "n_treat": 173,
+      "n_ctrl": 238,
+      "pre_weeks": [
+        1,
+        8
+      ],
+      "post_weeks": [
+        11,
+        16
+      ],
+      "att_ord_wk": 1.632,
+      "att_ord_ci95": [
+        0.94,
+        2.324
+      ],
+      "att_gmv_wk": 695.39,
+      "att_gmv_se": 233.22,
+      "att_gmv_ci95": [
+        238.27,
+        1152.52
+      ],
+      "total_inc_gmv": 721819.79,
+      "spend_inr": 1713356.16,
+      "p_value_gmv": 0.002867,
+      "iroas": 0.4213,
+      "iroas_se": 0.1413,
+      "iroas_ci95": [
+        0.1444,
+        0.6982
+      ]
+    },
+    "w1_act_vs_w2_act_steady": {
+      "label": "Full-Duration W1 vs W2 Adopters (Wk 11-16)",
+      "validity": "CLEAN",
+      "n_treat": 131,
+      "n_ctrl": 203,
+      "pre_weeks": [
+        1,
+        8
+      ],
+      "post_weeks": [
+        11,
+        16
+      ],
+      "att_ord_wk": 1.427,
+      "att_ord_ci95": [
+        0.726,
+        2.128
+      ],
+      "att_gmv_wk": 533.73,
+      "att_gmv_se": 237.9,
+      "att_gmv_ci95": [
+        67.44,
+        1000.02
+      ],
+      "total_inc_gmv": 419508.58,
+      "spend_inr": 1356329.65,
+      "p_value_gmv": 0.024867,
+      "iroas": 0.3093,
+      "iroas_se": 0.1379,
+      "iroas_ci95": [
+        0.0391,
+        0.5795
+      ]
+    },
+    "w2_act_vs_w1_act_reverse": {
+      "label": "Reverse DiD: W2 Active (excl Kol) vs W1 Active (Wk 19-26)",
+      "validity": "CLEAN",
+      "n_treat": 167,
+      "n_ctrl": 131,
+      "pre_weeks": [
+        11,
+        16
+      ],
+      "post_weeks": [
+        19,
+        26
+      ],
+      "att_ord_wk": 2.147,
+      "att_ord_ci95": [
+        1.302,
+        2.992
+      ],
+      "att_gmv_wk": 948.49,
+      "att_gmv_se": 282.11,
+      "att_gmv_ci95": [
+        395.54,
+        1501.43
+      ],
+      "total_inc_gmv": 1267176.45,
+      "spend_inr": 2362780.28,
+      "p_value_gmv": 0.000774,
+      "iroas": 0.5363,
+      "iroas_se": 0.1595,
+      "iroas_ci95": [
+        0.2237,
+        0.849
+      ]
+    },
+    "w1_all_vs_w2_all_itt": {
+      "label": "City-Level Market ITT (All W1 vs All W2, Wk 9-16)",
+      "validity": "CLEAN",
+      "n_treat": 480,
+      "n_ctrl": 600,
+      "pre_weeks": [
+        1,
+        8
+      ],
+      "post_weeks": [
+        9,
+        16
+      ],
+      "att_ord_wk": 0.493,
+      "att_ord_ci95": [
+        0.133,
+        0.852
+      ],
+      "att_gmv_wk": 240.19,
+      "att_gmv_se": 120.66,
+      "att_gmv_ci95": [
+        3.7,
+        476.69
+      ],
+      "total_inc_gmv": 922347.8,
+      "spend_inr": 1905952.83,
+      "p_value_gmv": 0.046514,
+      "iroas": 0.4839,
+      "iroas_se": 0.2431,
+      "iroas_ci95": [
+        0.0075,
+        0.9604
+      ],
+      "bootstrap_1000": {
+        "n_boot": 1000,
+        "seed": 42,
+        "median_iroas": 0.4817,
+        "ci95": [
+          0.0508,
+          0.936
+        ]
+      }
+    },
+    "w1_na_vs_w2_na_cannibalization": {
+      "label": "Cannibalization Test (W1 Never-Adopters vs W2 Never-Adopters)",
+      "validity": "CLEAN",
+      "n_treat": 307,
+      "n_ctrl": 362,
+      "pre_weeks": [
+        1,
+        8
+      ],
+      "post_weeks": [
+        9,
+        16
+      ],
+      "att_ord_wk": 0.095,
+      "att_ord_ci95": [
+        -0.299,
+        0.489
+      ],
+      "att_gmv_wk": 105.29,
+      "att_gmv_se": 136.62,
+      "att_gmv_ci95": [
+        -162.48,
+        373.06
+      ],
+      "total_inc_gmv": 258581.68,
+      "spend_inr": 0,
+      "p_value_gmv": 0.440908
+    },
+    "naive_w1_ad_vs_w1_na": {
+      "label": "Naive DiD: W1 Adopters vs W1 Never-Adopters",
+      "validity": "BIASED_PRETREND",
+      "n_treat": 173,
+      "n_ctrl": 307,
+      "pre_weeks": [
+        1,
+        8
+      ],
+      "post_weeks": [
+        9,
+        16
+      ],
+      "att_ord_wk": 2.329,
+      "att_ord_ci95": [
+        1.732,
+        2.927
+      ],
+      "att_gmv_wk": 1181.38,
+      "att_gmv_se": 185.71,
+      "att_gmv_ci95": [
+        817.38,
+        1545.37
+      ],
+      "total_inc_gmv": 1635024.32,
+      "spend_inr": 1905952.83,
+      "p_value_gmv": 0.0,
+      "iroas": 0.8579,
+      "iroas_se": 0.1349,
+      "iroas_ci95": [
+        0.5935,
+        1.1222
+      ]
+    },
+    "naive_w2_ad_vs_w2_na_all": {
+      "label": "Naive DiD: W2 Adopters vs W2 Never-Adopters (All)",
+      "validity": "FAILS_PT",
+      "n_treat": 238,
+      "n_ctrl": 362,
+      "pre_weeks": [
+        1,
+        16
+      ],
+      "post_weeks": [
+        17,
+        26
+      ],
+      "att_ord_wk": 3.14,
+      "att_ord_ci95": [
+        2.611,
+        3.67
+      ],
+      "att_gmv_wk": 1773.8,
+      "att_gmv_se": 175.42,
+      "att_gmv_ci95": [
+        1429.97,
+        2117.62
+      ],
+      "total_inc_gmv": 4221638.87,
+      "spend_inr": 3495588.42,
+      "p_value_gmv": 0.0,
+      "iroas": 1.2077,
+      "iroas_se": 0.1194,
+      "iroas_ci95": [
+        0.9736,
+        1.4418
+      ]
+    },
+    "naive_w2_ad_vs_w2_na_no_kol": {
+      "label": "Naive DiD: W2 Adopters vs W2 Never-Adopters (excl Kol)",
+      "validity": "FAILS_PT",
+      "n_treat": 195,
+      "n_ctrl": 285,
+      "pre_weeks": [
+        1,
+        16
+      ],
+      "post_weeks": [
+        17,
+        26
+      ],
+      "att_ord_wk": 3.171,
+      "att_ord_ci95": [
+        2.582,
+        3.759
+      ],
+      "att_gmv_wk": 1808.32,
+      "att_gmv_se": 199.06,
+      "att_gmv_ci95": [
+        1418.17,
+        2198.48
+      ],
+      "total_inc_gmv": 3526232.84,
+      "spend_inr": 2880625.6,
+      "p_value_gmv": 0.0,
+      "iroas": 1.2241,
+      "iroas_se": 0.1348,
+      "iroas_ci95": [
+        0.96,
+        1.4882
+      ]
+    }
+  },
+  "twfe_adopters_only": {
+    "n_obs": 10643,
+    "n_restaurants": 411,
+    "iroas": 0.693,
+    "se_clustered": 0.084,
+    "ci95": [
+      0.5282,
+      0.8577
+    ],
+    "inc_ord_per_1k_inr": 1.2617,
+    "se_ord_per_1k": 0.1173,
+    "implied_total_inc_gmv_inr": 5387478.96,
+    "implied_total_inc_gmv_ci95": [
+      4106770.94,
+      6668186.98
+    ],
+    "implied_total_inc_orders": 9809.0,
+    "incremental_share_vs_sales_24h_pct": 22.18
+  },
+  "event_study": [
+    {
+      "k": -8,
+      "n": 411,
+      "d_ord": -0.006,
+      "d_gmv": 39.15,
+      "d_gmv_se": 189.48,
+      "mean_spend": 0.0,
+      "implied_iroas": null
+    },
+    {
+      "k": -7,
+      "n": 411,
+      "d_ord": -0.202,
+      "d_gmv": -262.52,
+      "d_gmv_se": 188.72,
+      "mean_spend": 0.0,
+      "implied_iroas": null
+    },
+    {
+      "k": -6,
+      "n": 411,
+      "d_ord": 0.149,
+      "d_gmv": -105.34,
+      "d_gmv_se": 189.16,
+      "mean_spend": 0.0,
+      "implied_iroas": null
+    },
+    {
+      "k": -5,
+      "n": 411,
+      "d_ord": -0.458,
+      "d_gmv": -181.31,
+      "d_gmv_se": 180.56,
+      "mean_spend": 0.0,
+      "implied_iroas": null
+    },
+    {
+      "k": -4,
+      "n": 411,
+      "d_ord": 0.206,
+      "d_gmv": 119.58,
+      "d_gmv_se": 172.2,
+      "mean_spend": 0.0,
+      "implied_iroas": null
+    },
+    {
+      "k": -3,
+      "n": 411,
+      "d_ord": -0.072,
+      "d_gmv": 234.88,
+      "d_gmv_se": 184.67,
+      "mean_spend": 0.0,
+      "implied_iroas": null
+    },
+    {
+      "k": -2,
+      "n": 411,
+      "d_ord": 0.359,
+      "d_gmv": 237.47,
+      "d_gmv_se": 178.86,
+      "mean_spend": 0.0,
+      "implied_iroas": null
+    },
+    {
+      "k": -1,
+      "n": 411,
+      "d_ord": 0.023,
+      "d_gmv": -81.91,
+      "d_gmv_se": 195.39,
+      "mean_spend": 1.87,
+      "implied_iroas": null
+    },
+    {
+      "k": 0,
+      "n": 411,
+      "d_ord": 1.439,
+      "d_gmv": 656.55,
+      "d_gmv_se": 220.92,
+      "mean_spend": 1039.72,
+      "implied_iroas": 0.6315
+    },
+    {
+      "k": 1,
+      "n": 411,
+      "d_ord": 2.342,
+      "d_gmv": 1383.51,
+      "d_gmv_se": 232.22,
+      "mean_spend": 1779.32,
+      "implied_iroas": 0.7776
+    },
+    {
+      "k": 2,
+      "n": 401,
+      "d_ord": 2.837,
+      "d_gmv": 1589.88,
+      "d_gmv_se": 253.29,
+      "mean_spend": 1780.69,
+      "implied_iroas": 0.8928
+    },
+    {
+      "k": 3,
+      "n": 393,
+      "d_ord": 2.69,
+      "d_gmv": 1347.26,
+      "d_gmv_se": 222.47,
+      "mean_spend": 1765.93,
+      "implied_iroas": 0.7629
+    },
+    {
+      "k": 4,
+      "n": 387,
+      "d_ord": 3.124,
+      "d_gmv": 1846.93,
+      "d_gmv_se": 244.99,
+      "mean_spend": 1768.47,
+      "implied_iroas": 1.0444
+    },
+    {
+      "k": 5,
+      "n": 386,
+      "d_ord": 2.582,
+      "d_gmv": 1421.09,
+      "d_gmv_se": 218.7,
+      "mean_spend": 1761.32,
+      "implied_iroas": 0.8068
+    },
+    {
+      "k": 6,
+      "n": 375,
+      "d_ord": 3.638,
+      "d_gmv": 1882.79,
+      "d_gmv_se": 226.0,
+      "mean_spend": 1746.35,
+      "implied_iroas": 1.0781
+    },
+    {
+      "k": 7,
+      "n": 361,
+      "d_ord": 2.975,
+      "d_gmv": 1650.69,
+      "d_gmv_se": 261.71,
+      "mean_spend": 1745.47,
+      "implied_iroas": 0.9457
+    },
+    {
+      "k": 8,
+      "n": 289,
+      "d_ord": 3.248,
+      "d_gmv": 1811.06,
+      "d_gmv_se": 292.97,
+      "mean_spend": 1752.64,
+      "implied_iroas": 1.0333
+    },
+    {
+      "k": 9,
+      "n": 215,
+      "d_ord": 3.469,
+      "d_gmv": 1758.64,
+      "d_gmv_se": 324.74,
+      "mean_spend": 1762.73,
+      "implied_iroas": 0.9977
+    },
+    {
+      "k": 10,
+      "n": 133,
+      "d_ord": 3.388,
+      "d_gmv": 2119.56,
+      "d_gmv_se": 389.83,
+      "mean_spend": 1742.61,
+      "implied_iroas": 1.2163
+    },
+    {
+      "k": 11,
+      "n": 131,
+      "d_ord": 2.276,
+      "d_gmv": 1289.89,
+      "d_gmv_se": 377.66,
+      "mean_spend": 1760.25,
+      "implied_iroas": 0.7328
+    },
+    {
+      "k": 12,
+      "n": 131,
+      "d_ord": 3.407,
+      "d_gmv": 1756.47,
+      "d_gmv_se": 354.77,
+      "mean_spend": 1789.5,
+      "implied_iroas": 0.9815
+    }
+  ],
+  "early_stopper_validation": {
+    "n_early_stoppers_total": 77,
+    "n_analyzed_3plus_post_wks": 61,
+    "pre_diff_gmv_wk": 6174.03,
+    "active_diff_gmv_wk": 8908.76,
+    "active_lift_vs_pre": 2734.73,
+    "post_end_diff_gmv_wk": 7210.45,
+    "post_end_vs_pre": 1036.42
+  },
+  "heterogeneity": {
+    "objective": [
+      {
+        "segment": "orders",
+        "n_treat": 139,
+        "n_ctrl": 178,
+        "att_gmv_wk": 592.69,
+        "total_inc_gmv": 659074.46,
+        "spend_inr": 1536571.81,
+        "iroas": 0.4289,
+        "iroas_se": 0.1774,
+        "iroas_ci95": [
+          0.0813,
+          0.7766
+        ],
+        "eb_weight": 0.56,
+        "eb_shrunk_iroas": 0.417
+      },
+      {
+        "segment": "visibility",
+        "n_treat": 34,
+        "n_ctrl": 60,
+        "att_gmv_wk": 451.27,
+        "total_inc_gmv": 122745.53,
+        "spend_inr": 369381.02,
+        "iroas": 0.3323,
+        "iroas_se": 0.3247,
+        "iroas_ci95": [
+          -0.3041,
+          0.9687
+        ],
+        "eb_weight": 0.275,
+        "eb_shrunk_iroas": 0.3827
+      }
+    ],
+    "rating_tier": [
+      {
+        "segment": "[3.0, 3.8)",
+        "n_treat": 10,
+        "n_ctrl": 18,
+        "att_gmv_wk": 356.72,
+        "total_inc_gmv": 28537.89,
+        "spend_inr": 104607.95,
+        "iroas": 0.2728,
+        "iroas_se": 0.594,
+        "iroas_ci95": [
+          -0.8915,
+          1.4371
+        ],
+        "eb_weight": 0.102,
+        "eb_shrunk_iroas": 0.3887
+      },
+      {
+        "segment": "[3.8, 4.2)",
+        "n_treat": 66,
+        "n_ctrl": 81,
+        "att_gmv_wk": 888.38,
+        "total_inc_gmv": 469064.44,
+        "spend_inr": 755509.66,
+        "iroas": 0.6209,
+        "iroas_se": 0.2334,
+        "iroas_ci95": [
+          0.1633,
+          1.0784
+        ],
+        "eb_weight": 0.423,
+        "eb_shrunk_iroas": 0.4946
+      },
+      {
+        "segment": "[4.2, 5.0]",
+        "n_treat": 97,
+        "n_ctrl": 139,
+        "att_gmv_wk": 346.14,
+        "total_inc_gmv": 268608.34,
+        "spend_inr": 1045835.22,
+        "iroas": 0.2568,
+        "iroas_se": 0.2173,
+        "iroas_ci95": [
+          -0.1691,
+          0.6828
+        ],
+        "eb_weight": 0.459,
+        "eb_shrunk_iroas": 0.3353
+      }
+    ],
+    "daily_budget_inr": [
+      {
+        "segment": "300",
+        "n_treat": 36,
+        "n_ctrl": 49,
+        "att_gmv_wk": 198.27,
+        "total_inc_gmv": 57100.39,
+        "spend_inr": 386530.75,
+        "iroas": 0.1477,
+        "iroas_se": 0.4014,
+        "iroas_ci95": [
+          -0.639,
+          0.9345
+        ],
+        "eb_weight": 0.199,
+        "eb_shrunk_iroas": 0.3513
+      },
+      {
+        "segment": "500",
+        "n_treat": 53,
+        "n_ctrl": 77,
+        "att_gmv_wk": 361.31,
+        "total_inc_gmv": 153195.73,
+        "spend_inr": 588850.38,
+        "iroas": 0.2602,
+        "iroas_se": 0.2467,
+        "iroas_ci95": [
+          -0.2234,
+          0.7437
+        ],
+        "eb_weight": 0.397,
+        "eb_shrunk_iroas": 0.3456
+      },
+      {
+        "segment": "800",
+        "n_treat": 34,
+        "n_ctrl": 60,
+        "att_gmv_wk": 1205.81,
+        "total_inc_gmv": 327980.87,
+        "spend_inr": 373009.77,
+        "iroas": 0.8793,
+        "iroas_se": 0.3693,
+        "iroas_ci95": [
+          0.1554,
+          1.6032
+        ],
+        "eb_weight": 0.227,
+        "eb_shrunk_iroas": 0.5101
+      },
+      {
+        "segment": "1200",
+        "n_treat": 50,
+        "n_ctrl": 52,
+        "att_gmv_wk": 628.73,
+        "total_inc_gmv": 251493.62,
+        "spend_inr": 557561.93,
+        "iroas": 0.4511,
+        "iroas_se": 0.294,
+        "iroas_ci95": [
+          -0.1252,
+          1.0273
+        ],
+        "eb_weight": 0.316,
+        "eb_shrunk_iroas": 0.4174
+      }
+    ],
+    "cuisine": [
+      {
+        "segment": "Biryani",
+        "n_treat": 23,
+        "n_ctrl": 31,
+        "att_gmv_wk": 960.95,
+        "total_inc_gmv": 176813.9,
+        "spend_inr": 235128.98,
+        "iroas": 0.752,
+        "iroas_se": 0.4651,
+        "iroas_ci95": [
+          -0.1597,
+          1.6636
+        ],
+        "eb_weight": 0.156,
+        "eb_shrunk_iroas": 0.4565
+      },
+      {
+        "segment": "Chinese",
+        "n_treat": 19,
+        "n_ctrl": 24,
+        "att_gmv_wk": 1056.85,
+        "total_inc_gmv": 160641.58,
+        "spend_inr": 198511.21,
+        "iroas": 0.8092,
+        "iroas_se": 0.4631,
+        "iroas_ci95": [
+          -0.0985,
+          1.717
+        ],
+        "eb_weight": 0.157,
+        "eb_shrunk_iroas": 0.4658
+      },
+      {
+        "segment": "Desserts",
+        "n_treat": 21,
+        "n_ctrl": 31,
+        "att_gmv_wk": 736.94,
+        "total_inc_gmv": 123806.61,
+        "spend_inr": 241385.67,
+        "iroas": 0.5129,
+        "iroas_se": 0.3143,
+        "iroas_ci95": [
+          -0.1031,
+          1.1289
+        ],
+        "eb_weight": 0.288,
+        "eb_shrunk_iroas": 0.4338
+      },
+      {
+        "segment": "Healthy",
+        "n_treat": 23,
+        "n_ctrl": 34,
+        "att_gmv_wk": 1201.95,
+        "total_inc_gmv": 221158.21,
+        "spend_inr": 251665.93,
+        "iroas": 0.8788,
+        "iroas_se": 0.5056,
+        "iroas_ci95": [
+          -0.1123,
+          1.8698
+        ],
+        "eb_weight": 0.135,
+        "eb_shrunk_iroas": 0.4663
+      },
+      {
+        "segment": "North Indian",
+        "n_treat": 23,
+        "n_ctrl": 34,
+        "att_gmv_wk": 424.97,
+        "total_inc_gmv": 78193.88,
+        "spend_inr": 263552.29,
+        "iroas": 0.2967,
+        "iroas_se": 0.3841,
+        "iroas_ci95": [
+          -0.4562,
+          1.0496
+        ],
+        "eb_weight": 0.213,
+        "eb_shrunk_iroas": 0.3794
+      },
+      {
+        "segment": "Pizza",
+        "n_treat": 20,
+        "n_ctrl": 33,
+        "att_gmv_wk": -20.7,
+        "total_inc_gmv": -3311.55,
+        "spend_inr": 238690.3,
+        "iroas": -0.0139,
+        "iroas_se": 0.561,
+        "iroas_ci95": [
+          -1.1135,
+          1.0858
+        ],
+        "eb_weight": 0.113,
+        "eb_shrunk_iroas": 0.3549
+      },
+      {
+        "segment": "South Indian",
+        "n_treat": 20,
+        "n_ctrl": 22,
+        "att_gmv_wk": 297.14,
+        "total_inc_gmv": 47542.91,
+        "spend_inr": 205211.7,
+        "iroas": 0.2317,
+        "iroas_se": 0.418,
+        "iroas_ci95": [
+          -0.5875,
+          1.0509
+        ],
+        "eb_weight": 0.186,
+        "eb_shrunk_iroas": 0.3701
+      },
+      {
+        "segment": "Street Food",
+        "n_treat": 24,
+        "n_ctrl": 29,
+        "att_gmv_wk": -68.28,
+        "total_inc_gmv": -13108.9,
+        "spend_inr": 271806.75,
+        "iroas": -0.0482,
+        "iroas_se": 0.2289,
+        "iroas_ci95": [
+          -0.4968,
+          0.4003
+        ],
+        "eb_weight": 0.433,
+        "eb_shrunk_iroas": 0.207
+      }
+    ],
+    "wave1_city": [
+      {
+        "segment": "Bengaluru",
+        "n_treat": 42,
+        "n_ctrl": 238,
+        "att_gmv_wk": 773.64,
+        "total_inc_gmv": 259941.82,
+        "spend_inr": 463248.85,
+        "iroas": 0.5611,
+        "iroas_se": 0.2391,
+        "iroas_ci95": [
+          0.0924,
+          1.0298
+        ],
+        "eb_weight": 0.412,
+        "eb_shrunk_iroas": 0.4674
+      },
+      {
+        "segment": "Chennai",
+        "n_treat": 46,
+        "n_ctrl": 238,
+        "att_gmv_wk": 527.89,
+        "total_inc_gmv": 194264.38,
+        "spend_inr": 524293.04,
+        "iroas": 0.3705,
+        "iroas_se": 0.2622,
+        "iroas_ci95": [
+          -0.1434,
+          0.8844
+        ],
+        "eb_weight": 0.368,
+        "eb_shrunk_iroas": 0.3903
+      },
+      {
+        "segment": "Hyderabad",
+        "n_treat": 44,
+        "n_ctrl": 238,
+        "att_gmv_wk": 332.95,
+        "total_inc_gmv": 117197.1,
+        "spend_inr": 474862.59,
+        "iroas": 0.2468,
+        "iroas_se": 0.2384,
+        "iroas_ci95": [
+          -0.2205,
+          0.7141
+        ],
+        "eb_weight": 0.413,
+        "eb_shrunk_iroas": 0.3378
+      },
+      {
+        "segment": "Pune",
+        "n_treat": 41,
+        "n_ctrl": 238,
+        "att_gmv_wk": 592.8,
+        "total_inc_gmv": 194439.18,
+        "spend_inr": 443548.35,
+        "iroas": 0.4384,
+        "iroas_se": 0.2682,
+        "iroas_ci95": [
+          -0.0872,
+          0.964
+        ],
+        "eb_weight": 0.357,
+        "eb_shrunk_iroas": 0.4149
+      }
+    ]
+  }
+}

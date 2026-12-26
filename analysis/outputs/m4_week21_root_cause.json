@@ -1,0 +1,545 @@
+{
+  "generated_at_utc": "2026-12-26T21:33:17.779289+00:00",
+  "runtime_seconds": 2.77,
+  "kolkata_wk20_metrics": {
+    "total": {
+      "sessions": 19664,
+      "attempts": 3523,
+      "delivered": 3344,
+      "cancelled": 126,
+      "payment_failed": 53,
+      "pay_fail_rate_pct": 1.5,
+      "attempt_per_session": 0.17916,
+      "completion_rate": 0.949191,
+      "overall_conv": 0.170057,
+      "aov": 566.69,
+      "gmv": 1895020.0
+    },
+    "android": {
+      "sessions": 11994,
+      "attempts": 2150,
+      "delivered": 2049,
+      "cancelled": 69,
+      "payment_failed": 32,
+      "pay_fail_rate_pct": 1.49,
+      "attempt_per_session": 0.179256,
+      "completion_rate": 0.953023,
+      "overall_conv": 0.170835,
+      "aov": 568.63,
+      "gmv": 1165132.0
+    },
+    "ios": {
+      "sessions": 6082,
+      "attempts": 1088,
+      "delivered": 1026,
+      "cancelled": 43,
+      "payment_failed": 19,
+      "pay_fail_rate_pct": 1.75,
+      "attempt_per_session": 0.178889,
+      "completion_rate": 0.943015,
+      "overall_conv": 0.168695,
+      "aov": 558.46,
+      "gmv": 572977.0
+    },
+    "web": {
+      "sessions": 1588,
+      "attempts": 285,
+      "delivered": 269,
+      "cancelled": 14,
+      "payment_failed": 2,
+      "pay_fail_rate_pct": 0.7,
+      "attempt_per_session": 0.179471,
+      "completion_rate": 0.94386,
+      "overall_conv": 0.169395,
+      "aov": 583.31,
+      "gmv": 156911.0
+    }
+  },
+  "kolkata_wk21_metrics": {
+    "total": {
+      "sessions": 19382,
+      "attempts": 3485,
+      "delivered": 2704,
+      "cancelled": 133,
+      "payment_failed": 648,
+      "pay_fail_rate_pct": 18.59,
+      "attempt_per_session": 0.179806,
+      "completion_rate": 0.775897,
+      "overall_conv": 0.139511,
+      "aov": 554.31,
+      "gmv": 1498844.0
+    },
+    "android": {
+      "sessions": 12216,
+      "attempts": 2218,
+      "delivered": 1506,
+      "cancelled": 83,
+      "payment_failed": 629,
+      "pay_fail_rate_pct": 28.36,
+      "attempt_per_session": 0.181565,
+      "completion_rate": 0.67899,
+      "overall_conv": 0.123281,
+      "aov": 558.94,
+      "gmv": 841767.0
+    },
+    "ios": {
+      "sessions": 5725,
+      "attempts": 1011,
+      "delivered": 952,
+      "cancelled": 42,
+      "payment_failed": 17,
+      "pay_fail_rate_pct": 1.68,
+      "attempt_per_session": 0.176594,
+      "completion_rate": 0.941642,
+      "overall_conv": 0.166288,
+      "aov": 553.84,
+      "gmv": 527252.0
+    },
+    "web": {
+      "sessions": 1441,
+      "attempts": 256,
+      "delivered": 246,
+      "cancelled": 8,
+      "payment_failed": 2,
+      "pay_fail_rate_pct": 0.78,
+      "attempt_per_session": 0.177654,
+      "completion_rate": 0.960938,
+      "overall_conv": 0.170715,
+      "aov": 527.74,
+      "gmv": 129825.0
+    }
+  },
+  "log_additive_decomposition": {
+    "log_total_change": -0.234535,
+    "sessions_share_pct": 6.16,
+    "attempt_rate_share_pct": -1.53,
+    "completion_rate_share_pct": 85.95,
+    "aov_share_pct": 9.42,
+    "sessions_inr": -24400.02,
+    "attempt_rate_inr": 6079.81,
+    "completion_rate_inr": -340525.46,
+    "aov_inr": -37311.5
+  },
+  "kolkata_daily_aug21_sep01": [
+    {
+      "date": "2026-08-21",
+      "rain_mm": 4.9,
+      "sessions": 2829,
+      "android_versions": {
+        "7.3.5": 1671
+      },
+      "attempts": 505,
+      "delivered": 489,
+      "cancelled": 9,
+      "payment_failed": 7,
+      "pay_fail_pct": 1.39,
+      "gmv": 276184.0
+    },
+    {
+      "date": "2026-08-22",
+      "rain_mm": 4.9,
+      "sessions": 3459,
+      "android_versions": {
+        "7.3.5": 2082
+      },
+      "attempts": 632,
+      "delivered": 601,
+      "cancelled": 24,
+      "payment_failed": 7,
+      "pay_fail_pct": 1.11,
+      "gmv": 340182.0
+    },
+    {
+      "date": "2026-08-23",
+      "rain_mm": 19.3,
+      "sessions": 3401,
+      "android_versions": {
+        "7.3.5": 2145
+      },
+      "attempts": 610,
+      "delivered": 581,
+      "cancelled": 23,
+      "payment_failed": 6,
+      "pay_fail_pct": 0.98,
+      "gmv": 334781.0
+    },
+    {
+      "date": "2026-08-24",
+      "rain_mm": 32.5,
+      "sessions": 2567,
+      "android_versions": {
+        "7.3.5": 1085,
+        "7.4.0": 503
+      },
+      "attempts": 462,
+      "delivered": 397,
+      "cancelled": 21,
+      "payment_failed": 44,
+      "pay_fail_pct": 9.52,
+      "gmv": 207047.0
+    },
+    {
+      "date": "2026-08-25",
+      "rain_mm": 44.6,
+      "sessions": 2279,
+      "android_versions": {
+        "7.3.5": 477,
+        "7.4.0": 984
+      },
+      "attempts": 416,
+      "delivered": 307,
+      "cancelled": 10,
+      "payment_failed": 99,
+      "pay_fail_pct": 23.8,
+      "gmv": 170429.0
+    },
+    {
+      "date": "2026-08-26",
+      "rain_mm": 26.6,
+      "sessions": 2439,
+      "android_versions": {
+        "7.3.5": 199,
+        "7.4.0": 1351
+      },
+      "attempts": 426,
+      "delivered": 311,
+      "cancelled": 16,
+      "payment_failed": 99,
+      "pay_fail_pct": 23.24,
+      "gmv": 169875.0
+    },
+    {
+      "date": "2026-08-27",
+      "rain_mm": 29.2,
+      "sessions": 2743,
+      "android_versions": {
+        "7.3.5": 255,
+        "7.4.0": 1525
+      },
+      "attempts": 492,
+      "delivered": 348,
+      "cancelled": 19,
+      "payment_failed": 125,
+      "pay_fail_pct": 25.41,
+      "gmv": 190489.0
+    },
+    {
+      "date": "2026-08-28",
+      "rain_mm": 28.5,
+      "sessions": 2870,
+      "android_versions": {
+        "7.3.5": 277,
+        "7.4.0": 1413
+      },
+      "attempts": 519,
+      "delivered": 378,
+      "cancelled": 18,
+      "payment_failed": 123,
+      "pay_fail_pct": 23.7,
+      "gmv": 212762.0
+    },
+    {
+      "date": "2026-08-29",
+      "rain_mm": 50.2,
+      "sessions": 3279,
+      "android_versions": {
+        "7.3.5": 285,
+        "7.4.0": 1830
+      },
+      "attempts": 585,
+      "delivered": 412,
+      "cancelled": 24,
+      "payment_failed": 149,
+      "pay_fail_pct": 25.47,
+      "gmv": 235049.0
+    },
+    {
+      "date": "2026-08-30",
+      "rain_mm": 29.1,
+      "sessions": 3205,
+      "android_versions": {
+        "7.4.1": 2032
+      },
+      "attempts": 585,
+      "delivered": 551,
+      "cancelled": 25,
+      "payment_failed": 9,
+      "pay_fail_pct": 1.54,
+      "gmv": 313193.0
+    },
+    {
+      "date": "2026-08-31",
+      "rain_mm": 13.4,
+      "sessions": 2312,
+      "android_versions": {
+        "7.3.5": 1462
+      },
+      "attempts": 426,
+      "delivered": 394,
+      "cancelled": 27,
+      "payment_failed": 5,
+      "pay_fail_pct": 1.17,
+      "gmv": 226971.0
+    },
+    {
+      "date": "2026-09-01",
+      "rain_mm": 12.8,
+      "sessions": 2392,
+      "android_versions": {
+        "7.3.5": 1520
+      },
+      "attempts": 424,
+      "delivered": 404,
+      "cancelled": 13,
+      "payment_failed": 7,
+      "pay_fail_pct": 1.65,
+      "gmv": 226895.0
+    }
+  ],
+  "android_version_payment_matrix_wk21": {
+    "7.4.0": {
+      "COD": {
+        "total_attempts": 167,
+        "delivered": 150,
+        "cancelled": 10,
+        "payment_failed": 7,
+        "pay_fail_pct": 4.19,
+        "pf_items_value_inr": 6572.0
+      },
+      "UPI": {
+        "total_attempts": 940,
+        "delivered": 318,
+        "cancelled": 16,
+        "payment_failed": 606,
+        "pay_fail_pct": 64.47,
+        "pf_items_value_inr": 356833.0
+      },
+      "card": {
+        "total_attempts": 162,
+        "delivered": 148,
+        "cancelled": 10,
+        "payment_failed": 4,
+        "pay_fail_pct": 2.47,
+        "pf_items_value_inr": 1755.0
+      },
+      "wallet": {
+        "total_attempts": 105,
+        "delivered": 94,
+        "cancelled": 10,
+        "payment_failed": 1,
+        "pay_fail_pct": 0.95,
+        "pf_items_value_inr": 884.0
+      }
+    },
+    "7.3.5": {
+      "COD": {
+        "total_attempts": 48,
+        "delivered": 47,
+        "cancelled": 1,
+        "payment_failed": 0,
+        "pay_fail_pct": 0.0,
+        "pf_items_value_inr": 0.0
+      },
+      "UPI": {
+        "total_attempts": 323,
+        "delivered": 308,
+        "cancelled": 11,
+        "payment_failed": 4,
+        "pay_fail_pct": 1.24,
+        "pf_items_value_inr": 1926.0
+      },
+      "card": {
+        "total_attempts": 66,
+        "delivered": 62,
+        "cancelled": 4,
+        "payment_failed": 0,
+        "pay_fail_pct": 0.0,
+        "pf_items_value_inr": 0.0
+      },
+      "wallet": {
+        "total_attempts": 34,
+        "delivered": 30,
+        "cancelled": 3,
+        "payment_failed": 1,
+        "pay_fail_pct": 2.94,
+        "pf_items_value_inr": 316.0
+      }
+    },
+    "7.4.1": {
+      "COD": {
+        "total_attempts": 37,
+        "delivered": 35,
+        "cancelled": 2,
+        "payment_failed": 0,
+        "pay_fail_pct": 0.0,
+        "pf_items_value_inr": 0.0
+      },
+      "UPI": {
+        "total_attempts": 260,
+        "delivered": 243,
+        "cancelled": 12,
+        "payment_failed": 5,
+        "pay_fail_pct": 1.92,
+        "pf_items_value_inr": 2182.0
+      },
+      "card": {
+        "total_attempts": 40,
+        "delivered": 37,
+        "cancelled": 2,
+        "payment_failed": 1,
+        "pay_fail_pct": 2.5,
+        "pf_items_value_inr": 429.0
+      },
+      "wallet": {
+        "total_attempts": 36,
+        "delivered": 34,
+        "cancelled": 2,
+        "payment_failed": 0,
+        "pay_fail_pct": 0.0,
+        "pf_items_value_inr": 0.0
+      }
+    }
+  },
+  "direct_impact_sizing": {
+    "baseline_upi_735_pf_rate_pct": 1.24,
+    "expected_740_upi_failures": 11.6,
+    "actual_740_upi_failures": 606,
+    "excess_740_upi_failures": 594.4,
+    "baseline_k20_android_non_pf_completion_pct": 96.74,
+    "estimated_lost_delivered_orders": 575.0,
+    "estimated_lost_gmv_at_k20_aov_inr": 326960.07,
+    "avg_failed_740_upi_cart_inr": 588.83,
+    "estimated_lost_gmv_at_failed_cart_inr": 338576.9,
+    "wk20_to_wk21_delta_inr": -396176.0,
+    "rain_adjusted_counterfactual_gmv_inr": 1886445.52,
+    "drop_vs_rain_adjusted_cf_inr": -387601.52
+  },
+  "rain_and_festival_elasticity": {
+    "buckets": {
+      "0mm": {
+        "n_days": 1120,
+        "mean_orders_day": 463.51
+      },
+      "0-10mm": {
+        "n_days": 189,
+        "mean_orders_day": 463.51
+      },
+      "10-25mm": {
+        "n_days": 208,
+        "mean_orders_day": 472.25
+      },
+      "25-50mm": {
+        "n_days": 81,
+        "mean_orders_day": 480.79
+      },
+      "50+mm": {
+        "n_days": 14,
+        "mean_orders_day": 481.71
+      }
+    },
+    "festival": {
+      "non_festival": {
+        "n_days": 1612,
+        "mean_orders_day": 465.66
+      },
+      "festival": {
+        "n_days": 20,
+        "mean_orders_day": 708.75
+      }
+    },
+    "ols_rain": {
+      "slope": 0.4697,
+      "se": 0.1592,
+      "t_stat": 2.95,
+      "p_value": 0.003182
+    },
+    "kolkata_rain_mm_by_wk": {
+      "19": 150.0,
+      "20": 90.8,
+      "21": 240.7
+    }
+  },
+  "all_india_city_bridge": [
+    {
+      "city": "Pune",
+      "wave": 1,
+      "raksha_bandhan_aug28": true,
+      "wk20_gmv": 1932017.0,
+      "wk21_gmv": 2134812.0,
+      "diff_inr": 202795.0,
+      "pct_change": 10.5
+    },
+    {
+      "city": "Mumbai",
+      "wave": 2,
+      "raksha_bandhan_aug28": true,
+      "wk20_gmv": 1663036.0,
+      "wk21_gmv": 1825199.0,
+      "diff_inr": 162163.0,
+      "pct_change": 9.75
+    },
+    {
+      "city": "Jaipur",
+      "wave": 2,
+      "raksha_bandhan_aug28": true,
+      "wk20_gmv": 2172684.0,
+      "wk21_gmv": 2268173.0,
+      "diff_inr": 95489.0,
+      "pct_change": 4.39
+    },
+    {
+      "city": "Ahmedabad",
+      "wave": 2,
+      "raksha_bandhan_aug28": true,
+      "wk20_gmv": 1964706.0,
+      "wk21_gmv": 2043020.0,
+      "diff_inr": 78314.0,
+      "pct_change": 3.99
+    },
+    {
+      "city": "Delhi",
+      "wave": 2,
+      "raksha_bandhan_aug28": true,
+      "wk20_gmv": 1968016.0,
+      "wk21_gmv": 2041622.0,
+      "diff_inr": 73606.0,
+      "pct_change": 3.74
+    },
+    {
+      "city": "Chennai",
+      "wave": 1,
+      "raksha_bandhan_aug28": false,
+      "wk20_gmv": 1966286.0,
+      "wk21_gmv": 1967296.0,
+      "diff_inr": 1010.0,
+      "pct_change": 0.05
+    },
+    {
+      "city": "Hyderabad",
+      "wave": 1,
+      "raksha_bandhan_aug28": false,
+      "wk20_gmv": 1747256.0,
+      "wk21_gmv": 1718726.0,
+      "diff_inr": -28530.0,
+      "pct_change": -1.63
+    },
+    {
+      "city": "Bengaluru",
+      "wave": 1,
+      "raksha_bandhan_aug28": false,
+      "wk20_gmv": 1940365.0,
+      "wk21_gmv": 1866430.0,
+      "diff_inr": -73935.0,
+      "pct_change": -3.81
+    },
+    {
+      "city": "Kolkata",
+      "wave": 2,
+      "raksha_bandhan_aug28": false,
+      "wk20_gmv": 1895020.0,
+      "wk21_gmv": 1498844.0,
+      "diff_inr": -396176.0,
+      "pct_change": -20.91
+    }
+  ]
+}

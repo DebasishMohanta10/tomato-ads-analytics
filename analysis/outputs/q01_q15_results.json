@@ -1,0 +1,488 @@
+{
+  "generated_at_utc": "2026-12-26T21:33:12.478531+00:00",
+  "total_runtime_seconds": 14.55,
+  "queries": {
+    "q01": {
+      "question": "What was total GMV over the six months?",
+      "sql_file": "analysis/sql/q01.sql",
+      "runtime_ms": 282.7,
+      "rows": [
+        {
+          "gmv_delivered_items_inr": 440228493.0,
+          "gmv_delivered_gross_inr": 452819303.0,
+          "gmv_delivered_items_minus_disc_inr": 425555587.0,
+          "gmv_delivered_net_inr": 438146397.0,
+          "gmv_all_attempts_items_inr": 466038637.0,
+          "gmv_all_attempts_gross_inr": 479369227.0,
+          "dedup_order_attempts": 811935,
+          "delivered_orders": 766975
+        }
+      ]
+    },
+    "q02": {
+      "question": "How many restaurants ran Boost at least once?",
+      "sql_file": "analysis/sql/q02.sql",
+      "runtime_ms": 64.0,
+      "rows": [
+        {
+          "restaurants_in_campaigns": 411,
+          "restaurants_with_clicks": 411,
+          "restaurants_with_impressions": 411,
+          "total_restaurants": 1080,
+          "adoption_rate_pct": 38.06
+        }
+      ]
+    },
+    "q03": {
+      "question": "What is the overall CTR of Boost?",
+      "sql_file": "analysis/sql/q03.sql",
+      "runtime_ms": 7.6,
+      "rows": [
+        {
+          "total_clicks": 804876,
+          "total_impressions": 35090638,
+          "total_viewable_impressions": 22838649,
+          "ctr_served_pct": 2.2937,
+          "ctr_viewable_pct": 3.5242,
+          "ctr_excl_prestart_served_pct": 2.2937
+        }
+      ]
+    },
+    "q04": {
+      "question": "What share of Boost clicks led to an order?",
+      "sql_file": "analysis/sql/q04.sql",
+      "runtime_ms": 1426.9,
+      "rows": [
+        {
+          "total_clicks": 804876,
+          "clicks_conv_24h_deliv": 42243,
+          "conv_24h_deliv_pct": 5.2484,
+          "clicks_conv_24h_all": 44793,
+          "conv_24h_all_pct": 5.5652,
+          "clicks_conv_72h_deliv": 50417,
+          "conv_72h_deliv_pct": 6.2639,
+          "clicks_conv_7d_deliv": 51837,
+          "conv_7d_deliv_pct": 6.4404,
+          "daytime_08_23_conv_24h_all_pct": 3.8,
+          "offhours_00_07_conv_72h_all_pct": 99.94
+        }
+      ]
+    },
+    "q05": {
+      "question": "What was total ad spend?",
+      "sql_file": "analysis/sql/q05.sql",
+      "runtime_ms": 154.9,
+      "rows": [
+        {
+          "total_ad_spend_inr": 7774394.02,
+          "spend_excl_prestart_inr": 7770833.48,
+          "prestart_spend_inr": 3560.54,
+          "total_clicks": 804876,
+          "avg_cpc_inr": 9.6591
+        }
+      ]
+    },
+    "q06": {
+      "question": "What is the ROAS of Boost the way sales measures it?",
+      "sql_file": "analysis/sql/q06.sql",
+      "runtime_ms": 74.9,
+      "rows": [
+        {
+          "orders_24h_deliv": 42176,
+          "attributed_gmv_24h_deliv_items_inr": 24289200.0,
+          "total_ad_spend_inr": 7774394.02,
+          "roas_24h_deliv_items": 3.1243,
+          "roas_24h_deliv_gross": 3.2133,
+          "roas_24h_deliv_net": 3.1099,
+          "roas_24h_all_items": 3.311,
+          "roas_72h_deliv_items": 3.7147,
+          "roas_7d_deliv_items": 3.7868
+        }
+      ]
+    },
+    "q07": {
+      "question": "Which city has the highest CTR?",
+      "sql_file": "analysis/sql/q07.sql",
+      "runtime_ms": 21.9,
+      "rows": [
+        {
+          "city": "Ahmedabad",
+          "rollout_wave": 2,
+          "clicks": 73929,
+          "impressions": 2221401,
+          "viewable_impressions": 1445438,
+          "ctr_served_pct": 3.328,
+          "ctr_viewable_pct": 5.1146
+        },
+        {
+          "city": "Mumbai",
+          "rollout_wave": 2,
+          "clicks": 73812,
+          "impressions": 2633825,
+          "viewable_impressions": 1713026,
+          "ctr_served_pct": 2.8025,
+          "ctr_viewable_pct": 4.3089
+        },
+        {
+          "city": "Chennai",
+          "rollout_wave": 1,
+          "clicks": 118891,
+          "impressions": 4367656,
+          "viewable_impressions": 2839361,
+          "ctr_served_pct": 2.7221,
+          "ctr_viewable_pct": 4.1872
+        },
+        {
+          "city": "Kolkata",
+          "rollout_wave": 2,
+          "clicks": 62888,
+          "impressions": 2384405,
+          "viewable_impressions": 1550908,
+          "ctr_served_pct": 2.6375,
+          "ctr_viewable_pct": 4.0549
+        },
+        {
+          "city": "Hyderabad",
+          "rollout_wave": 1,
+          "clicks": 110416,
+          "impressions": 4857863,
+          "viewable_impressions": 3162585,
+          "ctr_served_pct": 2.2729,
+          "ctr_viewable_pct": 3.4913
+        },
+        {
+          "city": "Jaipur",
+          "rollout_wave": 2,
+          "clicks": 81418,
+          "impressions": 3613159,
+          "viewable_impressions": 2348556,
+          "ctr_served_pct": 2.2534,
+          "ctr_viewable_pct": 3.4667
+        },
+        {
+          "city": "Pune",
+          "rollout_wave": 1,
+          "clicks": 103396,
+          "impressions": 5289426,
+          "viewable_impressions": 3447034,
+          "ctr_served_pct": 1.9548,
+          "ctr_viewable_pct": 2.9996
+        },
+        {
+          "city": "Bengaluru",
+          "rollout_wave": 1,
+          "clicks": 112869,
+          "impressions": 6035995,
+          "viewable_impressions": 3933382,
+          "ctr_served_pct": 1.8699,
+          "ctr_viewable_pct": 2.8695
+        },
+        {
+          "city": "Delhi",
+          "rollout_wave": 2,
+          "clicks": 67257,
+          "impressions": 3686908,
+          "viewable_impressions": 2398359,
+          "ctr_served_pct": 1.8242,
+          "ctr_viewable_pct": 2.8043
+        }
+      ]
+    },
+    "q08": {
+      "question": "Which cuisine converts clicks to orders best?",
+      "sql_file": "analysis/sql/q08.sql",
+      "runtime_ms": 1634.6,
+      "rows": [
+        {
+          "cuisine": "Pizza",
+          "clicks": 106520,
+          "conv_24h_deliv_clicks": 6363,
+          "conv_24h_deliv_pct": 5.9735,
+          "conv_24h_all_pct": 6.3284,
+          "conv_72h_deliv_pct": 7.1095,
+          "conv_7d_deliv_pct": 7.3019
+        },
+        {
+          "cuisine": "Street Food",
+          "clicks": 106404,
+          "conv_24h_deliv_clicks": 6118,
+          "conv_24h_deliv_pct": 5.7498,
+          "conv_24h_all_pct": 6.1022,
+          "conv_72h_deliv_pct": 6.9114,
+          "conv_7d_deliv_pct": 7.12
+        },
+        {
+          "cuisine": "Chinese",
+          "clicks": 89556,
+          "conv_24h_deliv_clicks": 4768,
+          "conv_24h_deliv_pct": 5.324,
+          "conv_24h_all_pct": 5.6512,
+          "conv_72h_deliv_pct": 6.3424,
+          "conv_7d_deliv_pct": 6.5557
+        },
+        {
+          "cuisine": "Healthy",
+          "clicks": 108399,
+          "conv_24h_deliv_clicks": 5688,
+          "conv_24h_deliv_pct": 5.2473,
+          "conv_24h_all_pct": 5.5646,
+          "conv_72h_deliv_pct": 6.1938,
+          "conv_7d_deliv_pct": 6.3414
+        },
+        {
+          "cuisine": "South Indian",
+          "clicks": 76598,
+          "conv_24h_deliv_clicks": 3993,
+          "conv_24h_deliv_pct": 5.2129,
+          "conv_24h_all_pct": 5.5367,
+          "conv_72h_deliv_pct": 6.2639,
+          "conv_7d_deliv_pct": 6.4532
+        },
+        {
+          "cuisine": "Desserts",
+          "clicks": 98356,
+          "conv_24h_deliv_clicks": 4963,
+          "conv_24h_deliv_pct": 5.046,
+          "conv_24h_all_pct": 5.3286,
+          "conv_72h_deliv_pct": 6.0068,
+          "conv_7d_deliv_pct": 6.1582
+        },
+        {
+          "cuisine": "North Indian",
+          "clicks": 113895,
+          "conv_24h_deliv_clicks": 5542,
+          "conv_24h_deliv_pct": 4.8659,
+          "conv_24h_all_pct": 5.1416,
+          "conv_72h_deliv_pct": 5.7974,
+          "conv_7d_deliv_pct": 5.9529
+        },
+        {
+          "cuisine": "Biryani",
+          "clicks": 105148,
+          "conv_24h_deliv_clicks": 4808,
+          "conv_24h_deliv_pct": 4.5726,
+          "conv_24h_all_pct": 4.8769,
+          "conv_72h_deliv_pct": 5.5037,
+          "conv_7d_deliv_pct": 5.6663
+        }
+      ]
+    },
+    "q09": {
+      "question": "After launch, is the average order value different at restaurants that ran Boost?",
+      "sql_file": "analysis/sql/q09.sql",
+      "runtime_ms": 1926.2,
+      "rows": [
+        {
+          "slice": "post_city_launch_all",
+          "boost_aov_inr": 573.55,
+          "boost_orders": 182889,
+          "non_boost_aov_inr": 573.92,
+          "non_boost_orders": 224917,
+          "diff_inr": -0.36
+        },
+        {
+          "slice": "post_june1_naive_all",
+          "boost_aov_inr": 578.55,
+          "boost_orders": 243497,
+          "non_boost_aov_inr": 570.23,
+          "non_boost_orders": 293590,
+          "diff_inr": 8.32
+        },
+        {
+          "slice": "pre_city_launch_all",
+          "boost_aov_inr": 584.57,
+          "boost_orders": 160021,
+          "non_boost_aov_inr": 565.93,
+          "non_boost_orders": 199148,
+          "diff_inr": 18.64
+        },
+        {
+          "slice": "wave1_post",
+          "boost_aov_inr": 560.69,
+          "boost_orders": 101027,
+          "non_boost_aov_inr": 584.1,
+          "non_boost_orders": 139146,
+          "diff_inr": -23.42
+        },
+        {
+          "slice": "wave1_pre",
+          "boost_aov_inr": 561.83,
+          "boost_orders": 40875,
+          "non_boost_aov_inr": 583.47,
+          "non_boost_orders": 61724,
+          "diff_inr": -21.65
+        },
+        {
+          "slice": "wave2_post",
+          "boost_aov_inr": 589.44,
+          "boost_orders": 81862,
+          "non_boost_aov_inr": 557.39,
+          "non_boost_orders": 85771,
+          "diff_inr": 32.05
+        },
+        {
+          "slice": "wave2_pre",
+          "boost_aov_inr": 592.37,
+          "boost_orders": 119146,
+          "non_boost_aov_inr": 558.05,
+          "non_boost_orders": 137424,
+          "diff_inr": 34.32
+        }
+      ]
+    },
+    "q10": {
+      "question": "Which week had the lowest GMV in Kolkata, and by how much did it fall?",
+      "sql_file": "analysis/sql/q10.sql",
+      "runtime_ms": 7.0,
+      "rows": [
+        {
+          "dataset_week": 21,
+          "iso_week": 35,
+          "week_start_date": "2026-08-24",
+          "week_end_date": "2026-08-30",
+          "lowest_week_gmv_inr": 1498844.0,
+          "delivered_orders": 2704,
+          "wk20_gmv_inr": 1895020.0,
+          "drop_vs_wk20_inr": -396176.0,
+          "drop_vs_wk20_pct": -20.91,
+          "prior_4wk_avg_gmv_inr": 1854424.75,
+          "drop_vs_prior_4wk_inr": -355580.75,
+          "drop_vs_prior_4wk_pct": -19.17,
+          "other_25wk_avg_gmv_inr": 1803850.84,
+          "drop_vs_other_25wk_inr": -305006.84,
+          "drop_vs_other_25wk_pct": -16.91
+        }
+      ]
+    },
+    "q11": {
+      "question": "What share of orders were cancelled, and what share failed at payment?",
+      "sql_file": "analysis/sql/q11.sql",
+      "runtime_ms": 278.6,
+      "rows": [
+        {
+          "status": "delivered",
+          "order_count": 766975,
+          "share_pct": 94.4626,
+          "items_value_inr": 440228493.0
+        },
+        {
+          "status": "cancelled",
+          "order_count": 32060,
+          "share_pct": 3.9486,
+          "items_value_inr": 18388625.0
+        },
+        {
+          "status": "payment_failed",
+          "order_count": 12900,
+          "share_pct": 1.5888,
+          "items_value_inr": 7421519.0
+        }
+      ]
+    },
+    "q12": {
+      "question": "Which restaurant spent the most on Boost, and how much?",
+      "sql_file": "analysis/sql/q12.sql",
+      "runtime_ms": 2056.7,
+      "rows": [
+        {
+          "restaurant_id": "RCHE093",
+          "name": "Che Street Food Kitchen 93",
+          "city": "Chennai",
+          "cuisine": "Street Food",
+          "rating": 4.9,
+          "clicks": 3345,
+          "spend_inr": 40783.67
+        },
+        {
+          "restaurant_id": "RBEN091",
+          "name": "Ben South Indian Kitchen 91",
+          "city": "Bengaluru",
+          "cuisine": "South Indian",
+          "rating": 4.1,
+          "clicks": 3405,
+          "spend_inr": 39767.56
+        },
+        {
+          "restaurant_id": "RCHE101",
+          "name": "Che North Indian Kitchen 101",
+          "city": "Chennai",
+          "cuisine": "North Indian",
+          "rating": 4.1,
+          "clicks": 3095,
+          "spend_inr": 39553.13
+        },
+        {
+          "restaurant_id": "RBEN092",
+          "name": "Ben Pizza Kitchen 92",
+          "city": "Bengaluru",
+          "cuisine": "Pizza",
+          "rating": 4.3,
+          "clicks": 3059,
+          "spend_inr": 39118.87
+        },
+        {
+          "restaurant_id": "RHYD079",
+          "name": "Hyd Pizza Kitchen 79",
+          "city": "Hyderabad",
+          "cuisine": "Pizza",
+          "rating": 4.0,
+          "clicks": 3342,
+          "spend_inr": 39071.56
+        }
+      ]
+    },
+    "q13": {
+      "question": "What share of all ad spend comes from the top 10% of advertisers?",
+      "sql_file": "analysis/sql/q13.sql",
+      "runtime_ms": 1106.9,
+      "rows": [
+        {
+          "total_advertisers": 411,
+          "top_41_count": 41,
+          "top_41_spend_inr": 1464251.1,
+          "top_41_share_pct": 18.8343,
+          "top_42_count": 42,
+          "top_42_spend_inr": 1497052.76,
+          "top_42_share_pct": 19.2562
+        }
+      ]
+    },
+    "q14": {
+      "question": "How did all-India GMV change in week 21 compared with week 20?",
+      "sql_file": "analysis/sql/q14.sql",
+      "runtime_ms": 15.7,
+      "rows": [
+        {
+          "convention": "dataset_week_21_vs_20",
+          "wk20_gmv_inr": 17249386.0,
+          "wk21_gmv_inr": 17364122.0,
+          "diff_inr": 114736.0,
+          "pct_change": 0.67
+        },
+        {
+          "convention": "iso_week_21_vs_20",
+          "wk20_gmv_inr": 16600390.0,
+          "wk21_gmv_inr": 16482236.0,
+          "diff_inr": -118154.0,
+          "pct_change": -0.71
+        }
+      ]
+    },
+    "q15": {
+      "question": "How many distinct customers clicked an ad and then ordered from that restaurant?",
+      "sql_file": "analysis/sql/q15.sql",
+      "runtime_ms": 5394.5,
+      "rows": [
+        {
+          "cust_24h_deliv": 34483,
+          "cust_24h_all": 36211,
+          "cust_72h_deliv": 39586,
+          "cust_72h_all": 41502,
+          "cust_7d_deliv": 39927,
+          "cust_ever_deliv": 43177,
+          "cust_ever_all": 45149
+        }
+      ]
+    }
+  }
+}
